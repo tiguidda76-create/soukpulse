@@ -15,6 +15,7 @@ import {
   Radio,
   RotateCcw,
   Ruler,
+  ShieldCheck,
   Sparkles,
   Store,
   TrendingUp,
@@ -353,6 +354,36 @@ export function AtelierSpecModal({
                   <ExternalLink className="h-3.5 w-3.5" aria-hidden="true" />
                 </a>
               </div>
+
+              {/* Maâlem Authenticity Verification Callout */}
+              {typeof model.authenticityScore === "number" && (
+                <div className="rounded-xl border border-[#0E4D45]/25 bg-gradient-to-r from-[#0E4D45]/[0.08] via-[#0E4D45]/[0.04] to-[#FBF8F2] p-3.5">
+                  <div className="flex flex-wrap items-center justify-between gap-2">
+                    <div className="flex items-center gap-2.5">
+                      <span className="flex h-8 w-8 shrink-0 items-center justify-center rounded-lg bg-[#0E4D45] text-[#FBF8F2] shadow-xs">
+                        <ShieldCheck className="h-4 w-4" aria-hidden="true" />
+                      </span>
+                      <div>
+                        <p className="text-[10px] font-bold uppercase tracking-[0.15em] text-[#0E4D45]">
+                          Maâlem Authenticity Verification
+                        </p>
+                        <p className="font-mono text-xs font-bold text-[#191512]">
+                          {Math.round(model.authenticityScore)}% Verified Moroccan Craft
+                        </p>
+                      </div>
+                    </div>
+                    <span className="inline-flex items-center gap-1 rounded-full border border-[#0E4D45]/30 bg-[#0E4D45]/10 px-2.5 py-0.5 font-mono text-[10px] font-semibold uppercase tracking-wider text-[#0E4D45]">
+                      <ShieldCheck className="h-3 w-3" aria-hidden="true" />
+                      Gatekeeper Passed
+                    </span>
+                  </div>
+                  {model.authenticityReason && (
+                    <p className="mt-2.5 border-t border-[#0E4D45]/15 pt-2 text-xs leading-relaxed text-[#4A4037]">
+                      {model.authenticityReason}
+                    </p>
+                  )}
+                </div>
+              )}
 
               {/* Social Signal Banner when present */}
               {model.socialSignal && (

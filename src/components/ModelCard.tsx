@@ -9,6 +9,7 @@ import {
   Hash,
   MapPin,
   Radio,
+  ShieldCheck,
   Sparkles,
   Store,
   TrendingUp,
@@ -257,22 +258,37 @@ export function ModelCard({
           </p>
         )}
 
-        {/* Source Attribution */}
-        <div className="mt-3 flex flex-wrap items-center gap-x-2 gap-y-1 text-xs text-[#6C6054]">
-          <span className="inline-flex items-center gap-1.5 font-medium text-[#191512]">
-            {model.sourceChannel === "tiktok" || model.sourceChannel === "instagram" ? (
-              <Radio className="h-3.5 w-3.5 text-[#1B4B8A]" aria-hidden="true" />
-            ) : (
-              <Store className="h-3.5 w-3.5 text-[#C58638]" aria-hidden="true" />
-            )}
-            {model.sourceName}
-          </span>
-          <span className="text-[#C9B99F]" aria-hidden="true">
-            &bull;
-          </span>
-          <span className="text-[11px] text-[#6C6054]">
-            {CHANNEL_LABELS[model.sourceChannel]}
-          </span>
+        {/* Source Attribution & Authenticity Shield */}
+        <div className="mt-3 flex flex-wrap items-center justify-between gap-2 text-xs text-[#6C6054]">
+          <div className="flex flex-wrap items-center gap-x-2 gap-y-1 min-w-0">
+            <span className="inline-flex items-center gap-1.5 font-medium text-[#191512]">
+              {model.sourceChannel === "tiktok" || model.sourceChannel === "instagram" ? (
+                <Radio className="h-3.5 w-3.5 text-[#1B4B8A]" aria-hidden="true" />
+              ) : (
+                <Store className="h-3.5 w-3.5 text-[#C58638]" aria-hidden="true" />
+              )}
+              {model.sourceName}
+            </span>
+            <span className="text-[#C9B99F]" aria-hidden="true">
+              &bull;
+            </span>
+            <span className="text-[11px] text-[#6C6054]">
+              {CHANNEL_LABELS[model.sourceChannel]}
+            </span>
+          </div>
+
+          {typeof model.authenticityScore === "number" && (
+            <span
+              title={
+                model.authenticityReason ||
+                "Verified authentic Moroccan craft by Maâlem Authenticity Gatekeeper"
+              }
+              className="inline-flex shrink-0 items-center gap-1 rounded-full border border-[#0E4D45]/25 bg-[#0E4D45]/[0.08] px-2 py-0.5 font-mono text-[10px] font-semibold text-[#0E4D45]"
+            >
+              <ShieldCheck className="h-3 w-3 shrink-0 text-[#0E4D45]" aria-hidden="true" />
+              <span>{Math.round(model.authenticityScore)}% Authentic</span>
+            </span>
+          )}
         </div>
 
         {/* Compact Pricing & Margin Bar */}

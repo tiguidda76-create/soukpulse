@@ -5,6 +5,10 @@ import {
   OUTLIER_BRANDS,
   SALON_EVENTS,
 } from "@/lib/catalog-meta";
+import {
+  buildOrchestratorTrendDigest,
+  evaluateMoroccanAuthenticity,
+} from "@/lib/hunters/authenticity-gatekeeper";
 import { runBoutiqueHunter } from "@/lib/hunters/boutique-hunter";
 import { runSalonAndSocialHunter } from "@/lib/hunters/salon-social-hunter";
 import {
@@ -19,6 +23,7 @@ import type {
   CraftCategoryId,
   CraftModel,
   HuntRunSummary,
+  RejectedItemAudit,
   SoukPulseDataset,
 } from "@/types/soukpulse";
 
@@ -33,8 +38,9 @@ export interface HunterSwarmResult {
   summary: HuntRunSummary;
 }
 
-const MAX_MODELS_TOTAL = 120;
-const MAX_PER_CATEGORY = 18;
+const MAX_MODELS_TOTAL = 104;
+const MAX_PER_CATEGORY = 13;
+const MIN_PER_CATEGORY_FOR_FALLBACK = 3;
 
 function makeLog(
   agentId: AgentId,
@@ -57,46 +63,102 @@ function makeLog(
 }
 
 function dedupeKey(model: CraftModel): string {
-  const cleanTitle = model.title.toLowerCase().replace(/[^a-z0-9]+/g, " ").trim();
+  const cleanTitle = model.title
+    .toLowerCase()
+    .normalize("NFD")
+    .replace(/[\u0300-\u036f]/g, "")
+    .replace(/[^a-z0-9]+/g, " ")
+    .trim();
   return `${model.sourceDomain.toLowerCase()}::${cleanTitle}`;
+}
+
+function imageKey(model: CraftModel): string {
+  return model.imageUrl.split("?")[0].toLowerCase().trim();
+}
+
+function filterModelsThroughGatekeeper(
+  models: CraftModel[],
+  nowIso: string,
+): { passed: CraftModel[]; rejected: RejectedItemAudit[] } {
+  const passed: CraftModel[] = [];
+  const rejected: RejectedItemAudit[] = [];
+
+  for (const model of models) {
+    if (!model?.id || !model?.title || !model?.imageUrl) continue;
+    const auth = evaluateMoroccanAuthenticity({
+      title: model.title,
+      subtitle: model.subtitle,
+      sourceName: model.sourceName,
+      sourceDomain: model.sourceDomain,
+      category: model.category,
+      tags: model.tags,
+      imageUrl: model.imageUrl,
+    });
+
+    if (!auth.accepted) {
+      rejected.push({
+        title: model.title,
+        sourceName: model.sourceName,
+        reason: auth.reason,
+        rejectedAt: nowIso,
+      });
+      continue;
+    }
+
+    passed.push({
+      ...model,
+      authenticityScore: auth.score,
+      authenticityReason: auth.reason,
+    });
+  }
+
+  return { passed, rejected };
+}
+
+function dedupeRejectedAudit(entries: RejectedItemAudit[]): RejectedItemAudit[] {
+  const seen = new Set<string>();
+  const unique: RejectedItemAudit[] = [];
+
+  for (const item of entries) {
+    const key = `${item.sourceName.toLowerCase()}::${item.title.toLowerCase().trim()}`;
+    if (seen.has(key)) continue;
+    seen.add(key);
+    unique.push(item);
+    if (unique.length >= 30) break;
+  }
+
+  return unique;
 }
 
 function mergeAndBalanceModels(
   freshModels: CraftModel[],
-  existingModels: CraftModel[],
+  existingVerifiedModels: CraftModel[],
 ): { merged: CraftModel[]; newModelsFound: number } {
-  const existingKeys = new Set<string>(existingModels.map(dedupeKey));
+  const existingKeys = new Set<string>(existingVerifiedModels.map(dedupeKey));
   const seenKeys = new Set<string>();
   const seenIds = new Set<string>();
+  const seenImages = new Set<string>();
   const combined: CraftModel[] = [];
 
-  // 1. Fresh models take precedence so live prices/scores/timestamps refresh cleanly
+  const pushUnique = (model: CraftModel) => {
+    if (!model?.id || !model?.title || !model?.imageUrl) return;
+    const key = dedupeKey(model);
+    const img = imageKey(model);
+    if (seenKeys.has(key) || seenIds.has(model.id) || seenImages.has(img)) return;
+    seenKeys.add(key);
+    seenIds.add(model.id);
+    seenImages.add(img);
+    combined.push(model);
+  };
+
+  // 1. Fresh live-verified Moroccan craft models take precedence
   for (const model of freshModels) {
-    if (!model?.id || !model?.title || !model?.imageUrl) continue;
-    const key = dedupeKey(model);
-    if (seenKeys.has(key) || seenIds.has(model.id)) continue;
-    seenKeys.add(key);
-    seenIds.add(model.id);
-    combined.push(model);
+    pushUnique(model);
   }
 
-  // 2. Preserve existing discoveries not in this drop
-  for (const model of existingModels) {
-    if (!model?.id || !model?.title || !model?.imageUrl) continue;
-    const key = dedupeKey(model);
-    if (seenKeys.has(key) || seenIds.has(model.id)) continue;
-    seenKeys.add(key);
-    seenIds.add(model.id);
-    combined.push(model);
-  }
-
-  // 3. Ensure all curated category anchors exist if any bucket is sparse
-  for (const fallback of CURATED_FALLBACK_MODELS) {
-    const key = dedupeKey(fallback);
-    if (seenKeys.has(key) || seenIds.has(fallback.id)) continue;
-    seenKeys.add(key);
-    seenIds.add(fallback.id);
-    combined.push(fallback);
+  // 2. Preserve previously verified authentic Moroccan discoveries not in this drop
+  for (const model of existingVerifiedModels) {
+    pushUnique(model);
   }
 
   // Group by category and select top highest-signal models per bucket for balanced coverage
@@ -112,18 +174,53 @@ function mergeAndBalanceModels(
     }
   }
 
+  // 3. Only top up sparse categories (< 3 live models) with verified real-image Moroccan anchors
+  for (const fallback of CURATED_FALLBACK_MODELS) {
+    const bucket = buckets.get(fallback.category);
+    if (!bucket || bucket.length >= MIN_PER_CATEGORY_FOR_FALLBACK) continue;
+    const key = dedupeKey(fallback);
+    const img = imageKey(fallback);
+    if (seenKeys.has(key) || seenIds.has(fallback.id) || seenImages.has(img)) continue;
+    seenKeys.add(key);
+    seenIds.add(fallback.id);
+    seenImages.add(img);
+    bucket.push(fallback);
+  }
+
   const balanced: CraftModel[] = [];
   for (const cat of CATEGORIES) {
     const items = buckets.get(cat.id) ?? [];
     items.sort((a, b) => {
       if (a.isLiveHunted !== b.isLiveHunted) return a.isLiveHunted ? -1 : 1;
       if (b.trendScore !== a.trendScore) return b.trendScore - a.trendScore;
+      if ((b.authenticityScore ?? 90) !== (a.authenticityScore ?? 90)) {
+        return (b.authenticityScore ?? 90) - (a.authenticityScore ?? 90);
+      }
       return b.marginMultiplier - a.marginMultiplier;
     });
-    balanced.push(...items.slice(0, MAX_PER_CATEGORY));
+
+    // Interleave across ateliers within each category so no single boutique crowds out others
+    const bySource = new Map<string, CraftModel[]>();
+    for (const item of items) {
+      const list = bySource.get(item.sourceName) ?? [];
+      list.push(item);
+      bySource.set(item.sourceName, list);
+    }
+
+    const queues = Array.from(bySource.values());
+    const chosen: CraftModel[] = [];
+    while (chosen.length < MAX_PER_CATEGORY && queues.some((q) => q.length > 0)) {
+      for (const q of queues) {
+        if (chosen.length >= MAX_PER_CATEGORY) break;
+        const next = q.shift();
+        if (next) chosen.push(next);
+      }
+    }
+
+    balanced.push(...chosen);
   }
 
-  // Final sort by trendScore + recency and cap total payload at MAX_MODELS_TOTAL
+  // Final sort by trendScore + margin + recency and cap total payload at MAX_MODELS_TOTAL
   balanced.sort((a, b) => {
     if (b.trendScore !== a.trendScore) return b.trendScore - a.trendScore;
     if (b.marginMultiplier !== a.marginMultiplier) return b.marginMultiplier - a.marginMultiplier;
@@ -168,33 +265,60 @@ export async function runHunterSwarm(
     }),
   ]);
 
-  const freshCombined = [...boutiqueRes.models, ...salonSocialRes.models];
+  const nowIso = new Date().toISOString();
+
+  // Audit EVERY cached model and fresh salon/social model through Maâlem Authenticity Gatekeeper
+  // so legacy non-Moroccan items (Murano, Tapenade, LRNCE art, Aztec, Unsplash) are automatically purged!
+  const salonAudit = filterModelsThroughGatekeeper(salonSocialRes.models, nowIso);
+  const existingAudit = filterModelsThroughGatekeeper(existingDataset.models, nowIso);
+
+  const freshCombined = [...boutiqueRes.models, ...salonAudit.passed];
   const { merged, newModelsFound } = mergeAndBalanceModels(
     freshCombined,
-    existingDataset.models,
+    existingAudit.passed,
   );
+
+  const rejectedAudit = dedupeRejectedAudit([
+    ...boutiqueRes.rejectedAudit,
+    ...salonAudit.rejected,
+    ...existingAudit.rejected,
+    ...(existingDataset.rejectedAudit ?? []),
+  ]);
+
+  const trendDigest = buildOrchestratorTrendDigest(merged, rejectedAudit);
 
   const completedMs = Date.now();
   const completedAt = new Date(completedMs).toISOString();
   const durationMs = Math.max(1, completedMs - startedMs);
 
+  const gatekeeperSummaryLog = makeLog(
+    "authenticity-gatekeeper",
+    "Maâlem Authenticity Gatekeeper",
+    "success",
+    `Purification complete: ${merged.length} authentic Moroccan craft pieces verified (${trendDigest.authenticityPassRate}% pass rate, ${rejectedAudit.length} off-topic/non-Moroccan items blocked${
+      existingAudit.rejected.length > 0 ? `, ${existingAudit.rejected.length} legacy cached items purged` : ""
+    }).`,
+    "Authenticity Gatekeeper",
+    merged.length,
+  );
+
   const analystLog = makeLog(
     "craft-analyst",
     "Atelier Cost & Spec Analyst",
     "signal",
-    `Normalized & enriched ${merged.length} models across all 8 Moroccan craft categories (${newModelsFound} newly discovered in this mission).`,
+    `Normalized & enriched ${merged.length} pure Moroccan models across all 8 craft categories (${newModelsFound} newly discovered in this mission).`,
     "Atelier Cost Engine",
     merged.length,
   );
 
-  const sourcesScanned = boutiqueRes.totalSources + 4; // 7 live stores + 4 live RSS salon/social channels
+  const sourcesScanned = boutiqueRes.totalSources + 4; // pure Moroccan collection feeds + 4 live RSS salon/social channels
   const sourcesSucceeded = boutiqueRes.succeededSources + 4;
 
   const doneLog = makeLog(
     "orchestrator",
     "El-Maâlem Orchestrator",
     "success",
-    `Mission complete in ${(durationMs / 1000).toFixed(1)}s — ${boutiqueRes.succeededSources}/${boutiqueRes.totalSources} live outlier APIs succeeded, ${merged.length} curated & live models ready.`,
+    `Mission complete in ${(durationMs / 1000).toFixed(1)}s — ${boutiqueRes.succeededSources}/${boutiqueRes.totalSources} Moroccan atelier collections crawled, ${merged.length} 100% authentic pieces + Executive Brief ready.`,
     "SoukPulse Cloud",
     merged.length,
   );
@@ -203,6 +327,7 @@ export async function runHunterSwarm(
     startLog,
     ...boutiqueRes.logs,
     ...salonSocialRes.logs,
+    gatekeeperSummaryLog,
     analystLog,
     doneLog,
   ];
@@ -217,22 +342,20 @@ export async function runHunterSwarm(
     sourcesSucceeded,
     totalModels: merged.length,
     newModelsFound,
+    rejectedCount: rejectedAudit.length,
     aiSynthesisUsed: salonSocialRes.aiUsed,
     aiProvider: salonSocialRes.aiProvider,
     logs,
   };
 
   const recentRuns = [summary, ...existingDataset.recentRuns].slice(0, 15);
-  const updatedBrands = hydrateBrandMetrics(
-    existingDataset.outlierBrands.length > 0 ? existingDataset.outlierBrands : OUTLIER_BRANDS,
-    merged,
-    completedAt,
-  );
+  const updatedBrands = hydrateBrandMetrics(OUTLIER_BRANDS, merged, completedAt);
   const updatedAgents = hydrateAgentMetrics(
-    existingDataset.agents.length > 0 ? existingDataset.agents : DEFAULT_AGENTS,
+    DEFAULT_AGENTS,
     merged,
     salonSocialRes.socialTrends.length,
     completedAt,
+    rejectedAudit.length,
   );
 
   const draftDataset: SoukPulseDataset = {
@@ -240,10 +363,12 @@ export async function runHunterSwarm(
     storageMode: existingDataset.storageMode,
     models: merged,
     socialTrends: salonSocialRes.socialTrends,
-    salons: existingDataset.salons.length > 0 ? existingDataset.salons : SALON_EVENTS,
+    salons: SALON_EVENTS,
     outlierBrands: updatedBrands,
     agents: updatedAgents,
     recentRuns,
+    rejectedAudit,
+    trendDigest,
   };
 
   const savedMode = await saveDataset(draftDataset);

@@ -20,6 +20,7 @@ export type AgentId =
   | "boutique-hunter"
   | "salon-hunter"
   | "social-hunter"
+  | "authenticity-gatekeeper"
   | "craft-analyst";
 
 export type CraftRegion =
@@ -85,6 +86,34 @@ export interface CraftModel {
   salonBadge?: string; // e.g., "NY NOW Featured", "Who's Next Paris", "Faire Top Seller"
   socialSignal?: SocialSignalRef;
   huntedBy: AgentId;
+  authenticityScore?: number; // 0 - 100 Moroccan craft authenticity score
+  authenticityReason?: string;
+}
+
+export interface RejectedItemAudit {
+  title: string;
+  sourceName: string;
+  reason: string;
+  rejectedAt: string;
+}
+
+export interface OrchestratorTrendDigest {
+  generatedAt: string;
+  headline: string;
+  executiveSummary: string;
+  topProductionPicks: Array<{
+    modelId: string;
+    title: string;
+    category: CraftCategoryId;
+    sourceName: string;
+    marginMultiplier: number;
+    estWorkshopCostMad: number;
+    retailUsd: number | null;
+    whyProduceNow: string;
+  }>;
+  trendingMaterials: Array<{ name: string; count: number }>;
+  authenticityPassRate: number;
+  totalRejectedNoise: number;
 }
 
 export interface AgentProfile {
@@ -167,6 +196,7 @@ export interface HuntRunSummary {
   sourcesSucceeded: number;
   totalModels: number;
   newModelsFound: number;
+  rejectedCount?: number;
   aiSynthesisUsed: boolean;
   aiProvider: string;
   logs: AgentLogEntry[];
@@ -181,4 +211,6 @@ export interface SoukPulseDataset {
   outlierBrands: OutlierBrand[];
   agents: AgentProfile[];
   recentRuns: HuntRunSummary[];
+  rejectedAudit?: RejectedItemAudit[];
+  trendDigest?: OrchestratorTrendDigest;
 }
