@@ -1,0 +1,2869 @@
+{
+  "updatedAt": "2026-12-26T17:31:44.428Z",
+  "models": [
+    {
+      "id": "lrnce-50704",
+      "title": "ARIDE",
+      "subtitle": "ARIDE is handmade in Marrakech, Morocco. The artwork features hand-embroidered crochet and a stitched fabric…",
+      "category": "home-decor",
+      "sourceName": "LRNCE",
+      "sourceDomain": "lrnce.com",
+      "sourceChannel": "outlier-website",
+      "sourceUrl": "https://lrnce.com/shop/framed-artworks/fw-textiles/aride/",
+      "imageUrl": "https://lrnce.com/wp-content/uploads/2026/11/lrnce-framedartworks-textiles-aride.jpg",
+      "priceUsd": 2834,
+      "priceMad": 28340,
+      "estWorkshopCostMad": 3198,
+      "marginMultiplier": 8.9,
+      "trendScore": 98,
+      "isNewModel": true,
+      "isBreakout": true,
+      "isLiveHunted": true,
+      "discoveredAt": "2026-12-26T17:31:32.374Z",
+      "publishedAt": "2026-12-26T17:31:32.374Z",
+      "tags": [
+        "Textiles",
+        "new",
+        "LRNCE",
+        "home decor"
+      ],
+      "atelierSpec": {
+        "technique": "Hand-loomed / hand-finished Moroccan artisanal accent",
+        "materials": [
+          "Natural cotton/wool fibers",
+          "Hand-woven palm or hammered brass detail"
+        ],
+        "craftRegion": "Marrakech",
+        "dimensionsHint": "45 × 45 cm / sculptural tabletop scale",
+        "estimatedHours": 6,
+        "difficulty": "Standard",
+        "productionTip": "Offer cohesive 3-SKU tonal capsules (terracotta, chalk, olive) so concept stores can merchandise a complete shelf story in one Faire order."
+      },
+      "salonBadge": "Paris Concept Favorite",
+      "socialSignal": {
+        "platform": "Instagram",
+        "hashtag": "#lrncemarrakech",
+        "velocityLabel": "+112% 30d"
+      },
+      "huntedBy": "boutique-hunter"
+    },
+    {
+      "id": "lrnce-50715",
+      "title": "TEREBRA SHELL",
+      "subtitle": "TEREBRA SHELL is handmade in Marrakech, Morocco. The artwork features hand-embroidered crochet and a stitched…",
+      "category": "home-decor",
+      "sourceName": "LRNCE",
+      "sourceDomain": "lrnce.com",
+      "sourceChannel": "outlier-website",
+      "sourceUrl": "https://lrnce.com/shop/framed-artworks/fw-textiles/terebra-shell/",
+      "imageUrl": "https://lrnce.com/wp-content/uploads/2026/11/lrnce-framedartworks-textiles-terebrashell.jpg",
+      "priceUsd": 1690,
+      "priceMad": 16895,
+      "estWorkshopCostMad": 1939,
+      "marginMultiplier": 8.7,
+      "trendScore": 98,
+      "isNewModel": true,
+      "isBreakout": true,
+      "isLiveHunted": true,
+      "discoveredAt": "2026-12-26T17:31:32.374Z",
+      "publishedAt": "2026-12-26T17:31:32.374Z",
+      "tags": [
+        "Textiles",
+        "new",
+        "LRNCE",
+        "home decor"
+      ],
+      "atelierSpec": {
+        "technique": "Hand-loomed / hand-finished Moroccan artisanal accent",
+        "materials": [
+          "Natural cotton/wool fibers",
+          "Hand-woven palm or hammered brass detail"
+        ],
+        "craftRegion": "Marrakech",
+        "dimensionsHint": "45 × 45 cm / sculptural tabletop scale",
+        "estimatedHours": 6,
+        "difficulty": "Standard",
+        "productionTip": "Offer cohesive 3-SKU tonal capsules (terracotta, chalk, olive) so concept stores can merchandise a complete shelf story in one Faire order."
+      },
+      "salonBadge": "Paris Concept Favorite",
+      "socialSignal": {
+        "platform": "Instagram",
+        "hashtag": "#lrncemarrakech",
+        "velocityLabel": "+112% 30d"
+      },
+      "huntedBy": "boutique-hunter"
+    },
+    {
+      "id": "lrnce-50711",
+      "title": "DIAMONDS AND PEARLS",
+      "subtitle": "DIAMONDS AND PEARLS is handmade in Marrakech, Morocco. The artwork features hand-embroidered crochet and a…",
+      "category": "home-decor",
+      "sourceName": "LRNCE",
+      "sourceDomain": "lrnce.com",
+      "sourceChannel": "outlier-website",
+      "sourceUrl": "https://lrnce.com/shop/framed-artworks/fw-textiles/diamonds-and-pearls/",
+      "imageUrl": "https://lrnce.com/wp-content/uploads/2026/11/lrnce-framedartworks-textiles-diamondsandpearls.jpg",
+      "priceUsd": 1744,
+      "priceMad": 17440,
+      "estWorkshopCostMad": 1999,
+      "marginMultiplier": 8.7,
+      "trendScore": 98,
+      "isNewModel": true,
+      "isBreakout": true,
+      "isLiveHunted": true,
+      "discoveredAt": "2026-12-26T17:31:32.374Z",
+      "publishedAt": "2026-12-26T17:31:32.374Z",
+      "tags": [
+        "Textiles",
+        "new",
+        "LRNCE",
+        "home decor"
+      ],
+      "atelierSpec": {
+        "technique": "Hand-loomed / hand-finished Moroccan artisanal accent",
+        "materials": [
+          "Natural cotton/wool fibers",
+          "Hand-woven palm or hammered brass detail"
+        ],
+        "craftRegion": "Marrakech",
+        "dimensionsHint": "45 × 45 cm / sculptural tabletop scale",
+        "estimatedHours": 6,
+        "difficulty": "Standard",
+        "productionTip": "Offer cohesive 3-SKU tonal capsules (terracotta, chalk, olive) so concept stores can merchandise a complete shelf story in one Faire order."
+      },
+      "salonBadge": "Paris Concept Favorite",
+      "socialSignal": {
+        "platform": "Instagram",
+        "hashtag": "#lrncemarrakech",
+        "velocityLabel": "+112% 30d"
+      },
+      "huntedBy": "boutique-hunter"
+    },
+    {
+      "id": "lrnce-50706",
+      "title": "STORMY WEATHER",
+      "subtitle": "STORMY WEATHER is handmade in Marrakech, Morocco. The artwork features tiles hand-painted by Laurence and zellige…",
+      "category": "home-decor",
+      "sourceName": "LRNCE",
+      "sourceDomain": "lrnce.com",
+      "sourceChannel": "outlier-website",
+      "sourceUrl": "https://lrnce.com/shop/framed-artworks/tiles/stormy-weather/",
+      "imageUrl": "https://lrnce.com/wp-content/uploads/2026/11/lrnce-framedartworks-zelliges-stormyweather.jpg",
+      "priceUsd": 1635,
+      "priceMad": 16350,
+      "estWorkshopCostMad": 1879,
+      "marginMultiplier": 8.7,
+      "trendScore": 98,
+      "isNewModel": true,
+      "isBreakout": true,
+      "isLiveHunted": true,
+      "discoveredAt": "2026-12-26T17:31:32.374Z",
+      "publishedAt": "2026-12-26T17:31:32.374Z",
+      "tags": [
+        "Tiles",
+        "Holiday",
+        "new",
+        "LRNCE",
+        "home decor"
+      ],
+      "atelierSpec": {
+        "technique": "Hand-loomed / hand-finished Moroccan artisanal accent",
+        "materials": [
+          "Natural cotton/wool fibers",
+          "Hand-woven palm or hammered brass detail"
+        ],
+        "craftRegion": "Marrakech",
+        "dimensionsHint": "45 × 45 cm / sculptural tabletop scale",
+        "estimatedHours": 6,
+        "difficulty": "Standard",
+        "productionTip": "Offer cohesive 3-SKU tonal capsules (terracotta, chalk, olive) so concept stores can merchandise a complete shelf story in one Faire order."
+      },
+      "salonBadge": "Paris Concept Favorite",
+      "socialSignal": {
+        "platform": "Instagram",
+        "hashtag": "#lrncemarrakech",
+        "velocityLabel": "+112% 30d"
+      },
+      "huntedBy": "boutique-hunter"
+    },
+    {
+      "id": "lrnce-50724",
+      "title": "RIMAL CLOTHING RACK",
+      "subtitle": "RIMAL is designed and handmade in Marrakech, Morocco. The wrought iron rack features a hand-drawn design.",
+      "category": "home-decor",
+      "sourceName": "LRNCE",
+      "sourceDomain": "lrnce.com",
+      "sourceChannel": "outlier-website",
+      "sourceUrl": "https://lrnce.com/shop/furniture-and-objects/rimal-clothing-rack/",
+      "imageUrl": "https://lrnce.com/wp-content/uploads/2026/11/lrnce-objects-rimalclothingrack-solenne1.jpg",
+      "priceUsd": 741,
+      "priceMad": 7412,
+      "estWorkshopCostMad": 896,
+      "marginMultiplier": 8.3,
+      "trendScore": 98,
+      "isNewModel": true,
+      "isBreakout": true,
+      "isLiveHunted": true,
+      "discoveredAt": "2026-12-26T17:31:32.374Z",
+      "publishedAt": "2026-12-26T17:31:32.374Z",
+      "tags": [
+        "Furniture + Objects",
+        "new",
+        "LRNCE",
+        "home decor"
+      ],
+      "atelierSpec": {
+        "technique": "Hand-loomed / hand-finished Moroccan artisanal accent",
+        "materials": [
+          "Natural cotton/wool fibers",
+          "Hand-woven palm or hammered brass detail"
+        ],
+        "craftRegion": "Marrakech",
+        "dimensionsHint": "45 × 45 cm / sculptural tabletop scale",
+        "estimatedHours": 6,
+        "difficulty": "Standard",
+        "productionTip": "Offer cohesive 3-SKU tonal capsules (terracotta, chalk, olive) so concept stores can merchandise a complete shelf story in one Faire order."
+      },
+      "salonBadge": "Paris Concept Favorite",
+      "socialSignal": {
+        "platform": "Instagram",
+        "hashtag": "#lrncemarrakech",
+        "velocityLabel": "+112% 30d"
+      },
+      "huntedBy": "boutique-hunter"
+    },
+    {
+      "id": "lrnce-50745",
+      "title": "CONUS",
+      "subtitle": "CONUS is designed and handmade in Marrakech, Morocco. The wrought iron chair features a hand-drawn design and…",
+      "category": "home-decor",
+      "sourceName": "LRNCE",
+      "sourceDomain": "lrnce.com",
+      "sourceChannel": "outlier-website",
+      "sourceUrl": "https://lrnce.com/shop/furniture-and-objects/chairs/conus/",
+      "imageUrl": "https://lrnce.com/wp-content/uploads/2026/11/lrnce-chairs-conus.jpg",
+      "priceUsd": 703,
+      "priceMad": 7031,
+      "estWorkshopCostMad": 854,
+      "marginMultiplier": 8.2,
+      "trendScore": 98,
+      "isNewModel": true,
+      "isBreakout": true,
+      "isLiveHunted": true,
+      "discoveredAt": "2026-12-26T17:31:32.374Z",
+      "publishedAt": "2026-12-26T17:31:32.374Z",
+      "tags": [
+        "Chairs",
+        "new",
+        "LRNCE",
+        "home decor"
+      ],
+      "atelierSpec": {
+        "technique": "Hand-loomed / hand-finished Moroccan artisanal accent",
+        "materials": [
+          "Natural cotton/wool fibers",
+          "Hand-woven palm or hammered brass detail"
+        ],
+        "craftRegion": "Marrakech",
+        "dimensionsHint": "45 × 45 cm / sculptural tabletop scale",
+        "estimatedHours": 6,
+        "difficulty": "Standard",
+        "productionTip": "Offer cohesive 3-SKU tonal capsules (terracotta, chalk, olive) so concept stores can merchandise a complete shelf story in one Faire order."
+      },
+      "salonBadge": "Paris Concept Favorite",
+      "socialSignal": {
+        "platform": "Instagram",
+        "hashtag": "#lrncemarrakech",
+        "velocityLabel": "+112% 30d"
+      },
+      "huntedBy": "boutique-hunter"
+    },
+    {
+      "id": "lrnce-50889",
+      "title": "CINNABARI 2",
+      "subtitle": "CINNABARI 2 is handmade in Marrakech, Morocco. The wrought iron table features a zellige tabletop motif designed…",
+      "category": "tabourets",
+      "sourceName": "LRNCE",
+      "sourceDomain": "lrnce.com",
+      "sourceChannel": "outlier-website",
+      "sourceUrl": "https://lrnce.com/shop/furniture-and-objects/tables/cinnabari-2/",
+      "imageUrl": "https://lrnce.com/wp-content/uploads/2026/11/lrnce-objects-tablescinnabari.jpg",
+      "priceUsd": 785,
+      "priceMad": 7848,
+      "estWorkshopCostMad": 994,
+      "marginMultiplier": 7.9,
+      "trendScore": 98,
+      "isNewModel": true,
+      "isBreakout": true,
+      "isLiveHunted": true,
+      "discoveredAt": "2026-12-26T17:31:32.374Z",
+      "publishedAt": "2026-12-26T17:31:32.374Z",
+      "tags": [
+        "Tables",
+        "new",
+        "LRNCE",
+        "tabourets"
+      ],
+      "atelierSpec": {
+        "technique": "Mortise-and-tenon turned laurel/cedar frame with hand-twisted doum cord seat",
+        "materials": [
+          "Seasoned Atlas cedar or laurel wood",
+          "Hand-spun doum palm cord",
+          "Natural beeswax oil"
+        ],
+        "craftRegion": "Marrakech",
+        "dimensionsHint": "H 45cm × W 38cm × D 38cm",
+        "estimatedHours": 7,
+        "difficulty": "Standard",
+        "productionTip": "Kiln-dry wood below 10% moisture to avoid cracking in heated EU/US apartments; satin matte oil finishes outperform glossy varnish with interior designers."
+      },
+      "salonBadge": "Paris Concept Favorite",
+      "socialSignal": {
+        "platform": "Instagram",
+        "hashtag": "#moroccanstool",
+        "velocityLabel": "+118% 30d"
+      },
+      "huntedBy": "boutique-hunter"
+    },
+    {
+      "id": "lrnce-50791",
+      "title": "CINNABARI 1",
+      "subtitle": "CINNABARI 1 is handmade in Marrakech, Morocco. The wrought iron table features a zellige tabletop motif designed…",
+      "category": "tabourets",
+      "sourceName": "LRNCE",
+      "sourceDomain": "lrnce.com",
+      "sourceChannel": "outlier-website",
+      "sourceUrl": "https://lrnce.com/shop/furniture-and-objects/tables/cinnabari/",
+      "imageUrl": "https://lrnce.com/wp-content/uploads/2026/11/lrnce-objects-tables-cinnabari-.jpg",
+      "priceUsd": 785,
+      "priceMad": 7848,
+      "estWorkshopCostMad": 994,
+      "marginMultiplier": 7.9,
+      "trendScore": 98,
+      "isNewModel": true,
+      "isBreakout": true,
+      "isLiveHunted": true,
+      "discoveredAt": "2026-12-26T17:31:32.374Z",
+      "publishedAt": "2026-12-26T17:31:32.374Z",
+      "tags": [
+        "Tables",
+        "new",
+        "LRNCE",
+        "tabourets"
+      ],
+      "atelierSpec": {
+        "technique": "Mortise-and-tenon turned laurel/cedar frame with hand-twisted doum cord seat",
+        "materials": [
+          "Seasoned Atlas cedar or laurel wood",
+          "Hand-spun doum palm cord",
+          "Natural beeswax oil"
+        ],
+        "craftRegion": "Marrakech",
+        "dimensionsHint": "H 45cm × W 38cm × D 38cm",
+        "estimatedHours": 7,
+        "difficulty": "Standard",
+        "productionTip": "Kiln-dry wood below 10% moisture to avoid cracking in heated EU/US apartments; satin matte oil finishes outperform glossy varnish with interior designers."
+      },
+      "salonBadge": "Paris Concept Favorite",
+      "socialSignal": {
+        "platform": "Instagram",
+        "hashtag": "#moroccanstool",
+        "velocityLabel": "+118% 30d"
+      },
+      "huntedBy": "boutique-hunter"
+    },
+    {
+      "id": "lrnce-50868",
+      "title": "CALISTA",
+      "subtitle": "CALISTA is hand-made in Marrakech, Morocco using traditional ceramic techniques. The vase has been hand-drawn by…",
+      "category": "home-decor",
+      "sourceName": "LRNCE",
+      "sourceDomain": "lrnce.com",
+      "sourceChannel": "outlier-website",
+      "sourceUrl": "https://lrnce.com/shop/ceramics/vases/calista/",
+      "imageUrl": "https://lrnce.com/wp-content/uploads/2026/11/lrnce-ceramics-vases-calista.jpg",
+      "priceUsd": 463,
+      "priceMad": 4633,
+      "estWorkshopCostMad": 590,
+      "marginMultiplier": 7.9,
+      "trendScore": 98,
+      "isNewModel": true,
+      "isBreakout": true,
+      "isLiveHunted": true,
+      "discoveredAt": "2026-12-26T17:31:32.374Z",
+      "publishedAt": "2026-12-26T17:31:32.374Z",
+      "tags": [
+        "vases",
+        "new",
+        "LRNCE",
+        "home decor"
+      ],
+      "atelierSpec": {
+        "technique": "Hand-loomed / hand-finished Moroccan artisanal accent",
+        "materials": [
+          "Natural cotton/wool fibers",
+          "Hand-woven palm or hammered brass detail"
+        ],
+        "craftRegion": "Marrakech",
+        "dimensionsHint": "45 × 45 cm / sculptural tabletop scale",
+        "estimatedHours": 6,
+        "difficulty": "Standard",
+        "productionTip": "Offer cohesive 3-SKU tonal capsules (terracotta, chalk, olive) so concept stores can merchandise a complete shelf story in one Faire order."
+      },
+      "salonBadge": "Paris Concept Favorite",
+      "socialSignal": {
+        "platform": "Instagram",
+        "hashtag": "#lrncemarrakech",
+        "velocityLabel": "+112% 30d"
+      },
+      "huntedBy": "boutique-hunter"
+    },
+    {
+      "id": "tigmi-trading-15433552658681",
+      "title": "Small Vintage Timber & Sheepskin Stool",
+      "subtitle": "An endearing expression of form and texture, this small vintage timber stool has been thoughtfully reimagined in…",
+      "category": "tabourets",
+      "sourceName": "Tigmi Trading",
+      "sourceDomain": "tigmitrading.com",
+      "sourceChannel": "outlier-website",
+      "sourceUrl": "https://www.tigmitrading.com/products/small-vintage-timber-sheepskin-stool",
+      "imageUrl": "https://cdn.shopify.com/s/files/1/0659/8551/files/26B-HV-ST-ST-04314-Small-Timber-Upholstered-Stool-6980.jpg?v=1796177709",
+      "priceUsd": 645,
+      "priceMad": 6448,
+      "estWorkshopCostMad": 840,
+      "marginMultiplier": 7.7,
+      "trendScore": 98,
+      "isNewModel": true,
+      "isBreakout": true,
+      "isLiveHunted": true,
+      "discoveredAt": "2026-12-26T17:31:32.374Z",
+      "publishedAt": "2026-12-02T13:21:46+11:00",
+      "tags": [
+        "gift-edit-2026",
+        "Ottoman",
+        "Ship Furniture Small",
+        "Stool",
+        "stool-bench-daybed-ottoman",
+        "Vintage"
+      ],
+      "atelierSpec": {
+        "technique": "Mortise-and-tenon turned laurel/cedar frame with hand-twisted doum cord seat",
+        "materials": [
+          "Seasoned Atlas cedar or laurel wood",
+          "Hand-spun doum palm cord",
+          "Natural beeswax oil"
+        ],
+        "craftRegion": "Marrakech",
+        "dimensionsHint": "H 45cm × W 38cm × D 38cm",
+        "estimatedHours": 7,
+        "difficulty": "Standard",
+        "productionTip": "Kiln-dry wood below 10% moisture to avoid cracking in heated EU/US apartments; satin matte oil finishes outperform glossy varnish with interior designers."
+      },
+      "salonBadge": "Architectural Digest",
+      "socialSignal": {
+        "platform": "Instagram",
+        "hashtag": "#moroccanstool",
+        "velocityLabel": "+118% 30d"
+      },
+      "huntedBy": "boutique-hunter"
+    },
+    {
+      "id": "lrnce-50923",
+      "title": "ADA 2",
+      "subtitle": "ADA 2 is made in Marrakech, Morocco. The pillowcase features a gold zipper, a stitched fabric design and…",
+      "category": "home-decor",
+      "sourceName": "LRNCE",
+      "sourceDomain": "lrnce.com",
+      "sourceChannel": "outlier-website",
+      "sourceUrl": "https://lrnce.com/shop/textiles/pillowcases/ada-2/",
+      "imageUrl": "https://lrnce.com/wp-content/uploads/2026/11/lrnce-textiles-pillowcases-ada2.jpg",
+      "priceUsd": 256,
+      "priceMad": 2562,
+      "estWorkshopCostMad": 362,
+      "marginMultiplier": 7.1,
+      "trendScore": 98,
+      "isNewModel": true,
+      "isBreakout": true,
+      "isLiveHunted": true,
+      "discoveredAt": "2026-12-26T17:31:32.374Z",
+      "publishedAt": "2026-12-26T17:31:32.374Z",
+      "tags": [
+        "pillowcases",
+        "new",
+        "LRNCE",
+        "home decor"
+      ],
+      "atelierSpec": {
+        "technique": "Hand-loomed / hand-finished Moroccan artisanal accent",
+        "materials": [
+          "Natural cotton/wool fibers",
+          "Hand-woven palm or hammered brass detail"
+        ],
+        "craftRegion": "Marrakech",
+        "dimensionsHint": "45 × 45 cm / sculptural tabletop scale",
+        "estimatedHours": 6,
+        "difficulty": "Standard",
+        "productionTip": "Offer cohesive 3-SKU tonal capsules (terracotta, chalk, olive) so concept stores can merchandise a complete shelf story in one Faire order."
+      },
+      "salonBadge": "Paris Concept Favorite",
+      "socialSignal": {
+        "platform": "Instagram",
+        "hashtag": "#lrncemarrakech",
+        "velocityLabel": "+112% 30d"
+      },
+      "huntedBy": "boutique-hunter"
+    },
+    {
+      "id": "lrnce-50830",
+      "title": "NACRE",
+      "subtitle": "The leather sandals NACRE are designed and handmade in Marrakech, Morocco. The sandals are made with high-quality…",
+      "category": "babouches",
+      "sourceName": "LRNCE",
+      "sourceDomain": "lrnce.com",
+      "sourceChannel": "outlier-website",
+      "sourceUrl": "https://lrnce.com/shop/ready-to-wear/sandals/nacre/",
+      "imageUrl": "https://lrnce.com/wp-content/uploads/2026/11/lrnce-sandals-nacre.jpg",
+      "priceUsd": 207,
+      "priceMad": 2071,
+      "estWorkshopCostMad": 301,
+      "marginMultiplier": 6.9,
+      "trendScore": 98,
+      "isNewModel": true,
+      "isBreakout": true,
+      "isLiveHunted": true,
+      "discoveredAt": "2026-12-26T17:31:32.374Z",
+      "publishedAt": "2026-12-26T17:31:32.374Z",
+      "tags": [
+        "sandals",
+        "Holiday",
+        "new",
+        "LRNCE",
+        "babouches"
+      ],
+      "atelierSpec": {
+        "technique": "Traditional turned-seam soft goatskin lasting with modern cushioned rubber-inlaid sole",
+        "materials": [
+          "Supple drum-dyed goatskin leather",
+          "Memory-foam leather insole",
+          "Anti-slip crepe outsole"
+        ],
+        "craftRegion": "Marrakech",
+        "dimensionsHint": "EU 36–45 (true-to-size European last)",
+        "estimatedHours": 4,
+        "difficulty": "Standard",
+        "productionTip": "Modern street-wearable babouches with a 5mm stitched crepe outsole and square or softly tapered toe sell 3× faster on Faire than thin indoor-only soles."
+      },
+      "salonBadge": "Paris Concept Favorite",
+      "socialSignal": {
+        "platform": "TikTok",
+        "hashtag": "#moroccanbabouche",
+        "velocityLabel": "+176% 30d"
+      },
+      "huntedBy": "boutique-hunter"
+    },
+    {
+      "id": "lrnce-50848",
+      "title": "ITRI",
+      "subtitle": "ITRI is designed and handmade in Marrakech, Morocco. The candle holder features a hand-drawn design and and can…",
+      "category": "home-decor",
+      "sourceName": "LRNCE",
+      "sourceDomain": "lrnce.com",
+      "sourceChannel": "outlier-website",
+      "sourceUrl": "https://lrnce.com/shop/furniture-and-objects/candle-holders/itri-2/",
+      "imageUrl": "https://lrnce.com/wp-content/uploads/2026/11/lrnce-objects-candleholders-itri.jpg",
+      "priceUsd": 213,
+      "priceMad": 2126,
+      "estWorkshopCostMad": 314,
+      "marginMultiplier": 6.8,
+      "trendScore": 98,
+      "isNewModel": true,
+      "isBreakout": true,
+      "isLiveHunted": true,
+      "discoveredAt": "2026-12-26T17:31:32.374Z",
+      "publishedAt": "2026-12-26T17:31:32.374Z",
+      "tags": [
+        "Candles",
+        "Furniture + Objects",
+        "new",
+        "LRNCE",
+        "home decor"
+      ],
+      "atelierSpec": {
+        "technique": "Hand-loomed / hand-finished Moroccan artisanal accent",
+        "materials": [
+          "Natural cotton/wool fibers",
+          "Hand-woven palm or hammered brass detail"
+        ],
+        "craftRegion": "Marrakech",
+        "dimensionsHint": "45 × 45 cm / sculptural tabletop scale",
+        "estimatedHours": 6,
+        "difficulty": "Standard",
+        "productionTip": "Offer cohesive 3-SKU tonal capsules (terracotta, chalk, olive) so concept stores can merchandise a complete shelf story in one Faire order."
+      },
+      "salonBadge": "Paris Concept Favorite",
+      "socialSignal": {
+        "platform": "Instagram",
+        "hashtag": "#lrncemarrakech",
+        "velocityLabel": "+112% 30d"
+      },
+      "huntedBy": "boutique-hunter"
+    },
+    {
+      "id": "lrnce-50800",
+      "title": "NERINA",
+      "subtitle": "The leather sandals NERINA are designed and handmade in Marrakech, Morocco. They are handcrafted with genuine…",
+      "category": "babouches",
+      "sourceName": "LRNCE",
+      "sourceDomain": "lrnce.com",
+      "sourceChannel": "outlier-website",
+      "sourceUrl": "https://lrnce.com/shop/ready-to-wear/sandals/nerina/",
+      "imageUrl": "https://lrnce.com/wp-content/uploads/2026/11/lrnce-readytowear-sandals-nerina.jpg",
+      "priceUsd": 185,
+      "priceMad": 1853,
+      "estWorkshopCostMad": 277,
+      "marginMultiplier": 6.7,
+      "trendScore": 98,
+      "isNewModel": true,
+      "isBreakout": true,
+      "isLiveHunted": true,
+      "discoveredAt": "2026-12-26T17:31:32.374Z",
+      "publishedAt": "2026-12-26T17:31:32.374Z",
+      "tags": [
+        "sandals",
+        "Holiday",
+        "new",
+        "LRNCE",
+        "babouches"
+      ],
+      "atelierSpec": {
+        "technique": "Traditional turned-seam soft goatskin lasting with modern cushioned rubber-inlaid sole",
+        "materials": [
+          "Supple drum-dyed goatskin leather",
+          "Memory-foam leather insole",
+          "Anti-slip crepe outsole"
+        ],
+        "craftRegion": "Marrakech",
+        "dimensionsHint": "EU 36–45 (true-to-size European last)",
+        "estimatedHours": 4,
+        "difficulty": "Standard",
+        "productionTip": "Modern street-wearable babouches with a 5mm stitched crepe outsole and square or softly tapered toe sell 3× faster on Faire than thin indoor-only soles."
+      },
+      "salonBadge": "Paris Concept Favorite",
+      "socialSignal": {
+        "platform": "TikTok",
+        "hashtag": "#moroccanbabouche",
+        "velocityLabel": "+176% 30d"
+      },
+      "huntedBy": "boutique-hunter"
+    },
+    {
+      "id": "lrnce-50845",
+      "title": "BAB AL SHAMS",
+      "subtitle": "BAB AL SHAMS is designed and handmade in Marrakech, Morocco. The candle holder features a hand-drawn design and…",
+      "category": "home-decor",
+      "sourceName": "LRNCE",
+      "sourceDomain": "lrnce.com",
+      "sourceChannel": "outlier-website",
+      "sourceUrl": "https://lrnce.com/shop/furniture-and-objects/candle-holders/bab-al-shams/",
+      "imageUrl": "https://lrnce.com/wp-content/uploads/2026/11/lrnce-candleholders-babalshams.jpg",
+      "priceUsd": 169,
+      "priceMad": 1690,
+      "estWorkshopCostMad": 266,
+      "marginMultiplier": 6.4,
+      "trendScore": 98,
+      "isNewModel": true,
+      "isBreakout": true,
+      "isLiveHunted": true,
+      "discoveredAt": "2026-12-26T17:31:32.374Z",
+      "publishedAt": "2026-12-26T17:31:32.374Z",
+      "tags": [
+        "Candles",
+        "Furniture + Objects",
+        "new",
+        "LRNCE",
+        "home decor"
+      ],
+      "atelierSpec": {
+        "technique": "Hand-loomed / hand-finished Moroccan artisanal accent",
+        "materials": [
+          "Natural cotton/wool fibers",
+          "Hand-woven palm or hammered brass detail"
+        ],
+        "craftRegion": "Marrakech",
+        "dimensionsHint": "45 × 45 cm / sculptural tabletop scale",
+        "estimatedHours": 6,
+        "difficulty": "Standard",
+        "productionTip": "Offer cohesive 3-SKU tonal capsules (terracotta, chalk, olive) so concept stores can merchandise a complete shelf story in one Faire order."
+      },
+      "salonBadge": "Paris Concept Favorite",
+      "socialSignal": {
+        "platform": "Instagram",
+        "hashtag": "#lrncemarrakech",
+        "velocityLabel": "+112% 30d"
+      },
+      "huntedBy": "boutique-hunter"
+    },
+    {
+      "id": "chabi-chic-6788128669738",
+      "title": "SOUPIÈRE",
+      "subtitle": "Élégante et généreuse, la Soupière Empreinte Sahara incarne l'art de recevoir à la marocaine. Pensée pour réunir…",
+      "category": "home-decor",
+      "sourceName": "Chabi Chic",
+      "sourceDomain": "chabi-chic.com",
+      "sourceChannel": "outlier-website",
+      "sourceUrl": "https://www.chabi-chic.com/products/soupiere-empreinte-sahara",
+      "imageUrl": "https://cdn.shopify.com/s/files/1/0431/2085/files/image_b34662f6-5851-4041-83f5-fdeed8ec4d2d.webp?v=1778230127",
+      "priceUsd": 125,
+      "priceMad": 1254,
+      "estWorkshopCostMad": 218,
+      "marginMultiplier": 5.8,
+      "trendScore": 98,
+      "isNewModel": true,
+      "isBreakout": true,
+      "isLiveHunted": true,
+      "discoveredAt": "2026-12-26T17:31:32.374Z",
+      "publishedAt": "2026-12-03T15:08:06+00:00",
+      "tags": [
+        "Empreinte",
+        "EMPREINTE GOLD",
+        "SAHARA",
+        "SOUPIERE",
+        "Chabi Chic",
+        "home decor"
+      ],
+      "atelierSpec": {
+        "technique": "Hand-loomed / hand-finished Moroccan artisanal accent",
+        "materials": [
+          "Natural cotton/wool fibers",
+          "Hand-woven palm or hammered brass detail"
+        ],
+        "craftRegion": "Marrakech",
+        "dimensionsHint": "45 × 45 cm / sculptural tabletop scale",
+        "estimatedHours": 6,
+        "difficulty": "Standard",
+        "productionTip": "Offer cohesive 3-SKU tonal capsules (terracotta, chalk, olive) so concept stores can merchandise a complete shelf story in one Faire order."
+      },
+      "salonBadge": "Maison&Objet Outlier",
+      "socialSignal": {
+        "platform": "Instagram",
+        "hashtag": "#chabichic",
+        "velocityLabel": "+112% 30d"
+      },
+      "huntedBy": "boutique-hunter"
+    },
+    {
+      "id": "chabi-chic-15010290172287",
+      "title": "THÉIÈRE EMPREINTE MINT GOLD",
+      "subtitle": "Découvrez notre THÉIÈRE EMPREINTE MINT , l'accessoire indispensable pour un tea time chic et raffiné. Son design…",
+      "category": "ceramics",
+      "sourceName": "Chabi Chic",
+      "sourceDomain": "chabi-chic.com",
+      "sourceChannel": "outlier-website",
+      "sourceUrl": "https://www.chabi-chic.com/products/theiere-empreinte-mint-gold-ceramic",
+      "imageUrl": "https://cdn.shopify.com/s/files/1/0431/2085/files/image_54f96342-4282-413f-a7b3-e5e1485b3c4b.webp?v=1778229543",
+      "priceUsd": 71,
+      "priceMad": 709,
+      "estWorkshopCostMad": 126,
+      "marginMultiplier": 5.6,
+      "trendScore": 98,
+      "isNewModel": true,
+      "isBreakout": true,
+      "isLiveHunted": true,
+      "discoveredAt": "2026-12-26T17:31:32.374Z",
+      "publishedAt": "2026-12-01T15:53:57+00:00",
+      "tags": [
+        "Empreinte",
+        "mint",
+        "THEIERE",
+        "Chabi Chic",
+        "ceramics"
+      ],
+      "atelierSpec": {
+        "technique": "Wheel-thrown white clay with hand-painted mineral cobalt/ochre brushwork",
+        "materials": [
+          "Safi/Fes stoneware clay",
+          "Lead-free food-safe matte/gloss glaze"
+        ],
+        "craftRegion": "Safi",
+        "dimensionsHint": "Ø 22–28cm × H 10–24cm",
+        "estimatedHours": 5,
+        "difficulty": "Artisan",
+        "productionTip": "Certify lead-free & dishwasher-safe glaze formulations for US/EU tableware compliance; organic fluted rims and raw unglazed foot rings are top boutique sellers."
+      },
+      "salonBadge": "Maison&Objet Outlier",
+      "socialSignal": {
+        "platform": "Instagram",
+        "hashtag": "#tamegrouteceramics",
+        "velocityLabel": "+154% 30d"
+      },
+      "huntedBy": "boutique-hunter"
+    },
+    {
+      "id": "beni-rugs-15557821890627",
+      "title": "Range",
+      "subtitle": "An all-over mountain motif which represents the heritage of the Berber community who’ll weave your very own.",
+      "category": "rugs",
+      "sourceName": "Beni Rugs",
+      "sourceDomain": "benirugs.com",
+      "sourceChannel": "outlier-website",
+      "sourceUrl": "https://www.benirugs.com/products/range",
+      "imageUrl": "https://cdn.shopify.com/s/files/1/1971/1387/files/range_card_8a761faa-3c5a-49f2-a597-2ab5f1a0d571.jpg?v=1796702492",
+      "priceUsd": 2170,
+      "priceMad": 21700,
+      "estWorkshopCostMad": 3963,
+      "marginMultiplier": 5.5,
+      "trendScore": 98,
+      "isNewModel": true,
+      "isBreakout": true,
+      "isLiveHunted": true,
+      "discoveredAt": "2026-12-26T17:31:32.374Z",
+      "publishedAt": "2026-12-07T23:03:15-05:00",
+      "tags": [
+        "capsule:The Originals",
+        "card-rotate",
+        "color:Agrille",
+        "color:Burnt Red",
+        "color:Ciria",
+        "color:Forest Green"
+      ],
+      "atelierSpec": {
+        "technique": "High-pile hand-knotted live sheep wool (double-knot Berber weave)",
+        "materials": [
+          "100% highland Atlas wool",
+          "Natural mineral & vegetable dyes",
+          "Cotton warp"
+        ],
+        "craftRegion": "Middle Atlas",
+        "dimensionsHint": "200 × 300 cm (also popular in 80 × 240 cm runner)",
+        "estimatedHours": 85,
+        "difficulty": "Maâlem Master",
+        "productionTip": "Asymmetric architectural color-blocking, checkerboard motifs, and tonal cream-on-ochre reliefs command $1,200–$3,800 retail in New York & Sydney showrooms."
+      },
+      "salonBadge": "NY NOW / AD100",
+      "socialSignal": {
+        "platform": "Instagram",
+        "hashtag": "#beniourain",
+        "velocityLabel": "+142% 30d"
+      },
+      "huntedBy": "boutique-hunter"
+    },
+    {
+      "id": "beni-rugs-15557848006723",
+      "title": "Slope",
+      "subtitle": "An instantly classic riff on the traditional diamond motif. Irregular lines make each rug truly unique. Handwoven…",
+      "category": "rugs",
+      "sourceName": "Beni Rugs",
+      "sourceDomain": "benirugs.com",
+      "sourceChannel": "outlier-website",
+      "sourceUrl": "https://www.benirugs.com/products/slope",
+      "imageUrl": "https://cdn.shopify.com/s/files/1/1971/1387/files/slope_card_ee2c5e12-9846-4f3c-9119-f74eeed71483.jpg?v=1796433311",
+      "priceUsd": 2170,
+      "priceMad": 21700,
+      "estWorkshopCostMad": 3963,
+      "marginMultiplier": 5.5,
+      "trendScore": 98,
+      "isNewModel": true,
+      "isBreakout": true,
+      "isLiveHunted": true,
+      "discoveredAt": "2026-12-26T17:31:32.374Z",
+      "publishedAt": "2026-12-04T18:54:40-05:00",
+      "tags": [
+        "capsule:The Originals",
+        "card-rotate",
+        "color:Avorio",
+        "color:Burnt Red",
+        "color:Goldenrod",
+        "color:Gris Cendre"
+      ],
+      "atelierSpec": {
+        "technique": "High-pile hand-knotted live sheep wool (double-knot Berber weave)",
+        "materials": [
+          "100% highland Atlas wool",
+          "Natural mineral & vegetable dyes",
+          "Cotton warp"
+        ],
+        "craftRegion": "Middle Atlas",
+        "dimensionsHint": "200 × 300 cm (also popular in 80 × 240 cm runner)",
+        "estimatedHours": 85,
+        "difficulty": "Maâlem Master",
+        "productionTip": "Asymmetric architectural color-blocking, checkerboard motifs, and tonal cream-on-ochre reliefs command $1,200–$3,800 retail in New York & Sydney showrooms."
+      },
+      "salonBadge": "NY NOW / AD100",
+      "socialSignal": {
+        "platform": "Instagram",
+        "hashtag": "#beniourain",
+        "velocityLabel": "+142% 30d"
+      },
+      "huntedBy": "boutique-hunter"
+    },
+    {
+      "id": "beni-rugs-15557809242179",
+      "title": "Overlap",
+      "subtitle": "Overlapping lines intersect in this evolution of our popular Boxes design. A slightly Art Deco statement that…",
+      "category": "rugs",
+      "sourceName": "Beni Rugs",
+      "sourceDomain": "benirugs.com",
+      "sourceChannel": "outlier-website",
+      "sourceUrl": "https://www.benirugs.com/products/overlap",
+      "imageUrl": "https://cdn.shopify.com/s/files/1/1971/1387/files/overlap_card_c96dad3d-4b82-4cec-95f0-0d6bee464d80.jpg?v=1796433285",
+      "priceUsd": 2170,
+      "priceMad": 21700,
+      "estWorkshopCostMad": 3963,
+      "marginMultiplier": 5.5,
+      "trendScore": 98,
+      "isNewModel": true,
+      "isBreakout": true,
+      "isLiveHunted": true,
+      "discoveredAt": "2026-12-26T17:31:32.374Z",
+      "publishedAt": "2026-12-04T18:54:32-05:00",
+      "tags": [
+        "capsule:The Originals",
+        "card-rotate",
+        "color:Amber",
+        "color:Deep Red",
+        "color:Macadamia",
+        "color:Midnight Black"
+      ],
+      "atelierSpec": {
+        "technique": "High-pile hand-knotted live sheep wool (double-knot Berber weave)",
+        "materials": [
+          "100% highland Atlas wool",
+          "Natural mineral & vegetable dyes",
+          "Cotton warp"
+        ],
+        "craftRegion": "Middle Atlas",
+        "dimensionsHint": "200 × 300 cm (also popular in 80 × 240 cm runner)",
+        "estimatedHours": 85,
+        "difficulty": "Maâlem Master",
+        "productionTip": "Asymmetric architectural color-blocking, checkerboard motifs, and tonal cream-on-ochre reliefs command $1,200–$3,800 retail in New York & Sydney showrooms."
+      },
+      "salonBadge": "NY NOW / AD100",
+      "socialSignal": {
+        "platform": "Instagram",
+        "hashtag": "#beniourain",
+        "velocityLabel": "+142% 30d"
+      },
+      "huntedBy": "boutique-hunter"
+    },
+    {
+      "id": "beni-rugs-15557774147651",
+      "title": "Mapped",
+      "subtitle": "Map your course through the Atlas Mountains. Handwoven to order in Morocco from the highest quality, 100% live…",
+      "category": "rugs",
+      "sourceName": "Beni Rugs",
+      "sourceDomain": "benirugs.com",
+      "sourceChannel": "outlier-website",
+      "sourceUrl": "https://www.benirugs.com/products/mapped",
+      "imageUrl": "https://cdn.shopify.com/s/files/1/1971/1387/files/mapped_card_19bd469b-3731-42f0-8c0b-608c2998c57e.jpg?v=1796433254",
+      "priceUsd": 2170,
+      "priceMad": 21700,
+      "estWorkshopCostMad": 3963,
+      "marginMultiplier": 5.5,
+      "trendScore": 98,
+      "isNewModel": true,
+      "isBreakout": true,
+      "isLiveHunted": true,
+      "discoveredAt": "2026-12-26T17:31:32.374Z",
+      "publishedAt": "2026-12-04T18:54:25-05:00",
+      "tags": [
+        "capsule:The Originals",
+        "card-rotate",
+        "color:Amber",
+        "color:Avorio",
+        "color:Forest Green",
+        "color:Midnight Black"
+      ],
+      "atelierSpec": {
+        "technique": "High-pile hand-knotted live sheep wool (double-knot Berber weave)",
+        "materials": [
+          "100% highland Atlas wool",
+          "Natural mineral & vegetable dyes",
+          "Cotton warp"
+        ],
+        "craftRegion": "Middle Atlas",
+        "dimensionsHint": "200 × 300 cm (also popular in 80 × 240 cm runner)",
+        "estimatedHours": 85,
+        "difficulty": "Maâlem Master",
+        "productionTip": "Asymmetric architectural color-blocking, checkerboard motifs, and tonal cream-on-ochre reliefs command $1,200–$3,800 retail in New York & Sydney showrooms."
+      },
+      "salonBadge": "NY NOW / AD100",
+      "socialSignal": {
+        "platform": "Instagram",
+        "hashtag": "#beniourain",
+        "velocityLabel": "+142% 30d"
+      },
+      "huntedBy": "boutique-hunter"
+    },
+    {
+      "id": "lrnce-50721",
+      "title": "PERSONALISED PLATES 2",
+      "subtitle": "PERSONALISED PLATES 2 are hand-made in Marrakech, Morocco using traditional ceramic techniques. Offer a…",
+      "category": "home-decor",
+      "sourceName": "LRNCE",
+      "sourceDomain": "lrnce.com",
+      "sourceChannel": "outlier-website",
+      "sourceUrl": "https://lrnce.com/shop/ceramics/plates/personalised-plates-2/",
+      "imageUrl": "https://lrnce.com/wp-content/uploads/2026/11/lrnce-ceramics-plates-personalisedplates2-.jpg",
+      "priceUsd": 104,
+      "priceMad": 1036,
+      "estWorkshopCostMad": 194,
+      "marginMultiplier": 5.3,
+      "trendScore": 98,
+      "isNewModel": true,
+      "isBreakout": true,
+      "isLiveHunted": true,
+      "discoveredAt": "2026-12-26T17:31:32.374Z",
+      "publishedAt": "2026-12-26T17:31:32.374Z",
+      "tags": [
+        "plates",
+        "Holiday",
+        "new",
+        "LRNCE",
+        "home decor"
+      ],
+      "atelierSpec": {
+        "technique": "Hand-loomed / hand-finished Moroccan artisanal accent",
+        "materials": [
+          "Natural cotton/wool fibers",
+          "Hand-woven palm or hammered brass detail"
+        ],
+        "craftRegion": "Marrakech",
+        "dimensionsHint": "45 × 45 cm / sculptural tabletop scale",
+        "estimatedHours": 6,
+        "difficulty": "Standard",
+        "productionTip": "Offer cohesive 3-SKU tonal capsules (terracotta, chalk, olive) so concept stores can merchandise a complete shelf story in one Faire order."
+      },
+      "salonBadge": "Paris Concept Favorite",
+      "socialSignal": {
+        "platform": "Instagram",
+        "hashtag": "#lrncemarrakech",
+        "velocityLabel": "+112% 30d"
+      },
+      "huntedBy": "boutique-hunter"
+    },
+    {
+      "id": "chabi-chic-9655102964031",
+      "title": "PETIT PICHET",
+      "subtitle": "Invitez l’élégance artisanale à votre table avec notre PETIT PICHET EMPREINTE BLANC GOLD , aussi pratique que…",
+      "category": "ceramics",
+      "sourceName": "Chabi Chic",
+      "sourceDomain": "chabi-chic.com",
+      "sourceChannel": "outlier-website",
+      "sourceUrl": "https://www.chabi-chic.com/products/petit-pichet-empreinte-blanc",
+      "imageUrl": "https://cdn.shopify.com/s/files/1/0431/2085/files/image_1aebdbc5-8f50-4aec-9fb9-555b14c61322.webp?v=1778229304",
+      "priceUsd": 49,
+      "priceMad": 491,
+      "estWorkshopCostMad": 102,
+      "marginMultiplier": 4.8,
+      "trendScore": 98,
+      "isNewModel": true,
+      "isBreakout": true,
+      "isLiveHunted": true,
+      "discoveredAt": "2026-12-26T17:31:32.374Z",
+      "publishedAt": "2026-12-01T15:54:50+00:00",
+      "tags": [
+        "BLANC",
+        "Empreinte",
+        "pichet",
+        "THEIERES ET CARAFES",
+        "Chabi Chic",
+        "ceramics"
+      ],
+      "atelierSpec": {
+        "technique": "Wheel-thrown white clay with hand-painted mineral cobalt/ochre brushwork",
+        "materials": [
+          "Safi/Fes stoneware clay",
+          "Lead-free food-safe matte/gloss glaze"
+        ],
+        "craftRegion": "Safi",
+        "dimensionsHint": "Ø 22–28cm × H 10–24cm",
+        "estimatedHours": 5,
+        "difficulty": "Artisan",
+        "productionTip": "Certify lead-free & dishwasher-safe glaze formulations for US/EU tableware compliance; organic fluted rims and raw unglazed foot rings are top boutique sellers."
+      },
+      "salonBadge": "Maison&Objet Outlier",
+      "socialSignal": {
+        "platform": "Instagram",
+        "hashtag": "#tamegrouteceramics",
+        "velocityLabel": "+154% 30d"
+      },
+      "huntedBy": "boutique-hunter"
+    },
+    {
+      "id": "beni-rugs-6825801285699",
+      "title": "003 - Deep Red + Fawn",
+      "subtitle": "Atlas_Standard curated from Beni Rugs",
+      "category": "rugs",
+      "sourceName": "Beni Rugs",
+      "sourceDomain": "benirugs.com",
+      "sourceChannel": "outlier-website",
+      "sourceUrl": "https://www.benirugs.com/products/003-deep-red-fawn",
+      "imageUrl": "https://cdn.shopify.com/s/files/1/1971/1387/products/003_40_52.jpg?v=1756291735",
+      "priceUsd": 930,
+      "priceMad": 9300,
+      "estWorkshopCostMad": 2227,
+      "marginMultiplier": 4.2,
+      "trendScore": 98,
+      "isNewModel": true,
+      "isBreakout": true,
+      "isLiveHunted": true,
+      "discoveredAt": "2026-12-26T17:31:32.374Z",
+      "publishedAt": "2026-12-15T11:45:46-05:00",
+      "tags": [
+        "Atlas_Standard",
+        "contemporary",
+        "custom",
+        "email_rug",
+        "minimal",
+        "stripes"
+      ],
+      "atelierSpec": {
+        "technique": "High-pile hand-knotted live sheep wool (double-knot Berber weave)",
+        "materials": [
+          "100% highland Atlas wool",
+          "Natural mineral & vegetable dyes",
+          "Cotton warp"
+        ],
+        "craftRegion": "Middle Atlas",
+        "dimensionsHint": "200 × 300 cm (also popular in 80 × 240 cm runner)",
+        "estimatedHours": 85,
+        "difficulty": "Maâlem Master",
+        "productionTip": "Asymmetric architectural color-blocking, checkerboard motifs, and tonal cream-on-ochre reliefs command $1,200–$3,800 retail in New York & Sydney showrooms."
+      },
+      "salonBadge": "NY NOW / AD100",
+      "socialSignal": {
+        "platform": "Instagram",
+        "hashtag": "#beniourain",
+        "velocityLabel": "+142% 30d"
+      },
+      "huntedBy": "boutique-hunter"
+    },
+    {
+      "id": "beni-rugs-15568626286659",
+      "title": "Zenith",
+      "subtitle": "An irregular grid of parallel lines forms a grounding, unique backdrop for your space. No two will ever be the…",
+      "category": "rugs",
+      "sourceName": "Beni Rugs",
+      "sourceDomain": "benirugs.com",
+      "sourceChannel": "outlier-website",
+      "sourceUrl": "https://www.benirugs.com/products/zenith",
+      "imageUrl": "https://cdn.shopify.com/s/files/1/1971/1387/files/zenith_card_aaff775f-d80f-4fe1-9477-c179c61f9c49.jpg?v=1796700957",
+      "priceUsd": 930,
+      "priceMad": 9300,
+      "estWorkshopCostMad": 2227,
+      "marginMultiplier": 4.2,
+      "trendScore": 98,
+      "isNewModel": true,
+      "isBreakout": true,
+      "isLiveHunted": true,
+      "discoveredAt": "2026-12-26T17:31:32.374Z",
+      "publishedAt": "2026-12-07T23:03:17-05:00",
+      "tags": [
+        "capsule:The Originals",
+        "card-rotate",
+        "color:Agrille",
+        "color:Burnt Red",
+        "color:Gris Cendre",
+        "color:Majorelle Blue"
+      ],
+      "atelierSpec": {
+        "technique": "High-pile hand-knotted live sheep wool (double-knot Berber weave)",
+        "materials": [
+          "100% highland Atlas wool",
+          "Natural mineral & vegetable dyes",
+          "Cotton warp"
+        ],
+        "craftRegion": "Middle Atlas",
+        "dimensionsHint": "200 × 300 cm (also popular in 80 × 240 cm runner)",
+        "estimatedHours": 85,
+        "difficulty": "Maâlem Master",
+        "productionTip": "Asymmetric architectural color-blocking, checkerboard motifs, and tonal cream-on-ochre reliefs command $1,200–$3,800 retail in New York & Sydney showrooms."
+      },
+      "salonBadge": "NY NOW / AD100",
+      "socialSignal": {
+        "platform": "Instagram",
+        "hashtag": "#beniourain",
+        "velocityLabel": "+142% 30d"
+      },
+      "huntedBy": "boutique-hunter"
+    },
+    {
+      "id": "beni-rugs-15557862064195",
+      "title": "Steps Runner",
+      "subtitle": "These steps lay flat on the ground. A spin on the classic checkered pattern.",
+      "category": "rugs",
+      "sourceName": "Beni Rugs",
+      "sourceDomain": "benirugs.com",
+      "sourceChannel": "outlier-website",
+      "sourceUrl": "https://www.benirugs.com/products/steps-runner",
+      "imageUrl": "https://cdn.shopify.com/s/files/1/1971/1387/files/steps-runner_card_951313f6-339e-4e15-a8e3-4934d36d6b3b.jpg?v=1796433318",
+      "priceUsd": 775,
+      "priceMad": 7750,
+      "estWorkshopCostMad": 2010,
+      "marginMultiplier": 3.9,
+      "trendScore": 98,
+      "isNewModel": true,
+      "isBreakout": true,
+      "isLiveHunted": true,
+      "discoveredAt": "2026-12-26T17:31:32.374Z",
+      "publishedAt": "2026-12-04T18:54:42-05:00",
+      "tags": [
+        "capsule:Foundational",
+        "capsule:The Originals",
+        "card-rotate",
+        "color:Ciria",
+        "color:Deep Red",
+        "color:Delphinium"
+      ],
+      "atelierSpec": {
+        "technique": "High-pile hand-knotted live sheep wool (double-knot Berber weave)",
+        "materials": [
+          "100% highland Atlas wool",
+          "Natural mineral & vegetable dyes",
+          "Cotton warp"
+        ],
+        "craftRegion": "Middle Atlas",
+        "dimensionsHint": "200 × 300 cm (also popular in 80 × 240 cm runner)",
+        "estimatedHours": 85,
+        "difficulty": "Maâlem Master",
+        "productionTip": "Asymmetric architectural color-blocking, checkerboard motifs, and tonal cream-on-ochre reliefs command $1,200–$3,800 retail in New York & Sydney showrooms."
+      },
+      "salonBadge": "NY NOW / AD100",
+      "socialSignal": {
+        "platform": "Instagram",
+        "hashtag": "#beniourain",
+        "velocityLabel": "+142% 30d"
+      },
+      "huntedBy": "boutique-hunter"
+    },
+    {
+      "id": "beni-rugs-15557832736835",
+      "title": "Rasa Runner",
+      "subtitle": "A sophisticated clean slate, brought to life by the dyes (or lack thereof) that you choose.",
+      "category": "rugs",
+      "sourceName": "Beni Rugs",
+      "sourceDomain": "benirugs.com",
+      "sourceChannel": "outlier-website",
+      "sourceUrl": "https://www.benirugs.com/products/rasa-runner",
+      "imageUrl": "https://cdn.shopify.com/s/files/1/1971/1387/files/rasa-runner_card_4633ca2e-63e0-4be5-b7e9-48fa1ab6828e.jpg?v=1796433304",
+      "priceUsd": 775,
+      "priceMad": 7750,
+      "estWorkshopCostMad": 2010,
+      "marginMultiplier": 3.9,
+      "trendScore": 98,
+      "isNewModel": true,
+      "isBreakout": true,
+      "isLiveHunted": true,
+      "discoveredAt": "2026-12-26T17:31:32.374Z",
+      "publishedAt": "2026-12-04T18:54:37-05:00",
+      "tags": [
+        "capsule:Design Studio",
+        "capsule:The Originals",
+        "card-rotate",
+        "color:Avorio",
+        "color:Burnt Red",
+        "color:Forest Green"
+      ],
+      "atelierSpec": {
+        "technique": "High-pile hand-knotted live sheep wool (double-knot Berber weave)",
+        "materials": [
+          "100% highland Atlas wool",
+          "Natural mineral & vegetable dyes",
+          "Cotton warp"
+        ],
+        "craftRegion": "Middle Atlas",
+        "dimensionsHint": "200 × 300 cm (also popular in 80 × 240 cm runner)",
+        "estimatedHours": 85,
+        "difficulty": "Maâlem Master",
+        "productionTip": "Asymmetric architectural color-blocking, checkerboard motifs, and tonal cream-on-ochre reliefs command $1,200–$3,800 retail in New York & Sydney showrooms."
+      },
+      "salonBadge": "NY NOW / AD100",
+      "socialSignal": {
+        "platform": "Instagram",
+        "hashtag": "#beniourain",
+        "velocityLabel": "+142% 30d"
+      },
+      "huntedBy": "boutique-hunter"
+    },
+    {
+      "id": "beni-rugs-15557806817347",
+      "title": "Migration Runner",
+      "subtitle": "This rug places the Berber symbol for 'bird' over a field of color of your choosing.",
+      "category": "rugs",
+      "sourceName": "Beni Rugs",
+      "sourceDomain": "benirugs.com",
+      "sourceChannel": "outlier-website",
+      "sourceUrl": "https://www.benirugs.com/products/migration-runner",
+      "imageUrl": "https://cdn.shopify.com/s/files/1/1971/1387/files/migration-runner_card_21ae3b89-fbc2-4e16-937e-ae99bea94d2b.jpg?v=1796433279",
+      "priceUsd": 775,
+      "priceMad": 7750,
+      "estWorkshopCostMad": 2010,
+      "marginMultiplier": 3.9,
+      "trendScore": 98,
+      "isNewModel": true,
+      "isBreakout": true,
+      "isLiveHunted": true,
+      "discoveredAt": "2026-12-26T17:31:32.374Z",
+      "publishedAt": "2026-12-04T18:54:31-05:00",
+      "tags": [
+        "capsule:Design Studio",
+        "capsule:The Originals",
+        "card-rotate",
+        "color:Agrille",
+        "color:Amber",
+        "color:Banksia"
+      ],
+      "atelierSpec": {
+        "technique": "High-pile hand-knotted live sheep wool (double-knot Berber weave)",
+        "materials": [
+          "100% highland Atlas wool",
+          "Natural mineral & vegetable dyes",
+          "Cotton warp"
+        ],
+        "craftRegion": "Middle Atlas",
+        "dimensionsHint": "200 × 300 cm (also popular in 80 × 240 cm runner)",
+        "estimatedHours": 85,
+        "difficulty": "Maâlem Master",
+        "productionTip": "Asymmetric architectural color-blocking, checkerboard motifs, and tonal cream-on-ochre reliefs command $1,200–$3,800 retail in New York & Sydney showrooms."
+      },
+      "salonBadge": "NY NOW / AD100",
+      "socialSignal": {
+        "platform": "Instagram",
+        "hashtag": "#beniourain",
+        "velocityLabel": "+142% 30d"
+      },
+      "huntedBy": "boutique-hunter"
+    },
+    {
+      "id": "beni-rugs-15557798494275",
+      "title": "Microcheck Runner",
+      "subtitle": "Small and infinite. These slightly irregular squares span the entirety of this design.",
+      "category": "rugs",
+      "sourceName": "Beni Rugs",
+      "sourceDomain": "benirugs.com",
+      "sourceChannel": "outlier-website",
+      "sourceUrl": "https://www.benirugs.com/products/microcheck-runner",
+      "imageUrl": "https://cdn.shopify.com/s/files/1/1971/1387/files/microcheck-runner_card_31de1f6d-5cc3-4ae1-be25-c7b45328c88c.jpg?v=1796433272",
+      "priceUsd": 775,
+      "priceMad": 7750,
+      "estWorkshopCostMad": 2010,
+      "marginMultiplier": 3.9,
+      "trendScore": 98,
+      "isNewModel": true,
+      "isBreakout": true,
+      "isLiveHunted": true,
+      "discoveredAt": "2026-12-26T17:31:32.374Z",
+      "publishedAt": "2026-12-04T18:54:29-05:00",
+      "tags": [
+        "capsule:The Originals",
+        "card-rotate",
+        "color:Agrille",
+        "color:Goldenrod",
+        "color:Gris Cendre",
+        "color:Midnight Black"
+      ],
+      "atelierSpec": {
+        "technique": "High-pile hand-knotted live sheep wool (double-knot Berber weave)",
+        "materials": [
+          "100% highland Atlas wool",
+          "Natural mineral & vegetable dyes",
+          "Cotton warp"
+        ],
+        "craftRegion": "Middle Atlas",
+        "dimensionsHint": "200 × 300 cm (also popular in 80 × 240 cm runner)",
+        "estimatedHours": 85,
+        "difficulty": "Maâlem Master",
+        "productionTip": "Asymmetric architectural color-blocking, checkerboard motifs, and tonal cream-on-ochre reliefs command $1,200–$3,800 retail in New York & Sydney showrooms."
+      },
+      "salonBadge": "NY NOW / AD100",
+      "socialSignal": {
+        "platform": "Instagram",
+        "hashtag": "#beniourain",
+        "velocityLabel": "+142% 30d"
+      },
+      "huntedBy": "boutique-hunter"
+    },
+    {
+      "id": "beni-rugs-15557768675395",
+      "title": "Little Boxes Runner",
+      "subtitle": "An expanse of color, bookended by two neat grids.",
+      "category": "rugs",
+      "sourceName": "Beni Rugs",
+      "sourceDomain": "benirugs.com",
+      "sourceChannel": "outlier-website",
+      "sourceUrl": "https://www.benirugs.com/products/little-boxes-runner",
+      "imageUrl": "https://cdn.shopify.com/s/files/1/1971/1387/files/little-boxes-runner_card_3deddac3-559e-4f55-90ab-f97d6043fe8d.jpg?v=1796433247",
+      "priceUsd": 775,
+      "priceMad": 7750,
+      "estWorkshopCostMad": 2010,
+      "marginMultiplier": 3.9,
+      "trendScore": 98,
+      "isNewModel": true,
+      "isBreakout": true,
+      "isLiveHunted": true,
+      "discoveredAt": "2026-12-26T17:31:32.374Z",
+      "publishedAt": "2026-12-04T18:54:23-05:00",
+      "tags": [
+        "capsule:Design Studio",
+        "capsule:The Originals",
+        "card-rotate",
+        "color:Agrille",
+        "color:Burnt Red",
+        "color:Delphinium"
+      ],
+      "atelierSpec": {
+        "technique": "High-pile hand-knotted live sheep wool (double-knot Berber weave)",
+        "materials": [
+          "100% highland Atlas wool",
+          "Natural mineral & vegetable dyes",
+          "Cotton warp"
+        ],
+        "craftRegion": "Middle Atlas",
+        "dimensionsHint": "200 × 300 cm (also popular in 80 × 240 cm runner)",
+        "estimatedHours": 85,
+        "difficulty": "Maâlem Master",
+        "productionTip": "Asymmetric architectural color-blocking, checkerboard motifs, and tonal cream-on-ochre reliefs command $1,200–$3,800 retail in New York & Sydney showrooms."
+      },
+      "salonBadge": "NY NOW / AD100",
+      "socialSignal": {
+        "platform": "Instagram",
+        "hashtag": "#beniourain",
+        "velocityLabel": "+142% 30d"
+      },
+      "huntedBy": "boutique-hunter"
+    },
+    {
+      "id": "lrnce-50811",
+      "title": "PALMA",
+      "subtitle": "PALMA is a contemporary chair built around a polished stainless steel frame, it pairs a hand-carved dark cedar…",
+      "category": "home-decor",
+      "sourceName": "LRNCE",
+      "sourceDomain": "lrnce.com",
+      "sourceChannel": "outlier-website",
+      "sourceUrl": "https://lrnce.com/shop/furniture-and-objects/chairs/palma/",
+      "imageUrl": "https://lrnce.com/wp-content/uploads/2026/11/lrnce-objects-palma-1-1-scaled.jpg",
+      "priceUsd": 1581,
+      "priceMad": 15805,
+      "estWorkshopCostMad": 1819,
+      "marginMultiplier": 8.7,
+      "trendScore": 97,
+      "isNewModel": true,
+      "isBreakout": true,
+      "isLiveHunted": true,
+      "discoveredAt": "2026-12-26T17:31:32.374Z",
+      "publishedAt": "2026-12-26T17:31:32.374Z",
+      "tags": [
+        "Chairs",
+        "Furniture + Objects",
+        "new",
+        "LRNCE",
+        "home decor"
+      ],
+      "atelierSpec": {
+        "technique": "Hand-loomed / hand-finished Moroccan artisanal accent",
+        "materials": [
+          "Natural cotton/wool fibers",
+          "Hand-woven palm or hammered brass detail"
+        ],
+        "craftRegion": "Marrakech",
+        "dimensionsHint": "45 × 45 cm / sculptural tabletop scale",
+        "estimatedHours": 6,
+        "difficulty": "Standard",
+        "productionTip": "Offer cohesive 3-SKU tonal capsules (terracotta, chalk, olive) so concept stores can merchandise a complete shelf story in one Faire order."
+      },
+      "salonBadge": "Paris Concept Favorite",
+      "socialSignal": {
+        "platform": "Instagram",
+        "hashtag": "#lrncemarrakech",
+        "velocityLabel": "+112% 30d"
+      },
+      "huntedBy": "boutique-hunter"
+    },
+    {
+      "id": "tigmi-trading-15436366414073",
+      "title": "Peros Ceramic Urn",
+      "subtitle": "A sculptural ceramic urn by Northern Rivers artists Mitch and Rebekah Parry of Pazzalotti. Drawing on classical…",
+      "category": "ceramics",
+      "sourceName": "Tigmi Trading",
+      "sourceDomain": "tigmitrading.com",
+      "sourceChannel": "outlier-website",
+      "sourceUrl": "https://www.tigmitrading.com/products/peros-ceramic-urn",
+      "imageUrl": "https://cdn.shopify.com/s/files/1/0659/8551/files/PAZA04457-O-Peros-Urn-Glazed-Ceramic-7194.jpg?v=1796258867",
+      "priceUsd": 800,
+      "priceMad": 7995,
+      "estWorkshopCostMad": 927,
+      "marginMultiplier": 8.6,
+      "trendScore": 97,
+      "isNewModel": true,
+      "isBreakout": true,
+      "isLiveHunted": true,
+      "discoveredAt": "2026-12-26T17:31:32.374Z",
+      "publishedAt": "2026-12-03T14:05:31+11:00",
+      "tags": [
+        "Art",
+        "Bedroom",
+        "Best Seller",
+        "gift-edit-2026",
+        "Homewares",
+        "Kitchen"
+      ],
+      "atelierSpec": {
+        "technique": "Wheel-thrown white clay with hand-painted mineral cobalt/ochre brushwork",
+        "materials": [
+          "Safi/Fes stoneware clay",
+          "Lead-free food-safe matte/gloss glaze"
+        ],
+        "craftRegion": "Safi",
+        "dimensionsHint": "Ø 22–28cm × H 10–24cm",
+        "estimatedHours": 5,
+        "difficulty": "Artisan",
+        "productionTip": "Certify lead-free & dishwasher-safe glaze formulations for US/EU tableware compliance; organic fluted rims and raw unglazed foot rings are top boutique sellers."
+      },
+      "salonBadge": "Architectural Digest",
+      "socialSignal": {
+        "platform": "Instagram",
+        "hashtag": "#tamegrouteceramics",
+        "velocityLabel": "+154% 30d"
+      },
+      "huntedBy": "boutique-hunter"
+    },
+    {
+      "id": "tigmi-trading-15436614926585",
+      "title": "Vintage Figurative Ceramic Relief",
+      "subtitle": "An expressive vintage ceramic bas-relief exploring the human form through abstracted, reclining figures. Soft,…",
+      "category": "ceramics",
+      "sourceName": "Tigmi Trading",
+      "sourceDomain": "tigmitrading.com",
+      "sourceChannel": "outlier-website",
+      "sourceUrl": "https://www.tigmitrading.com/products/vintage-figurative-ceramic-relief",
+      "imageUrl": "https://cdn.shopify.com/s/files/1/0659/8551/files/26B-HV-ART-FF-04221-Vintage-Ceramic-Plaque-7216.jpg?v=1796264620",
+      "priceUsd": 820,
+      "priceMad": 8203,
+      "estWorkshopCostMad": 950,
+      "marginMultiplier": 8.6,
+      "trendScore": 97,
+      "isNewModel": true,
+      "isBreakout": true,
+      "isLiveHunted": true,
+      "discoveredAt": "2026-12-26T17:31:32.374Z",
+      "publishedAt": "2026-12-03T13:36:40+11:00",
+      "tags": [
+        "Art",
+        "gift-edit-2026",
+        "Homewares",
+        "Sculpture",
+        "Vintage",
+        "Tigmi Trading"
+      ],
+      "atelierSpec": {
+        "technique": "Wheel-thrown white clay with hand-painted mineral cobalt/ochre brushwork",
+        "materials": [
+          "Safi/Fes stoneware clay",
+          "Lead-free food-safe matte/gloss glaze"
+        ],
+        "craftRegion": "Safi",
+        "dimensionsHint": "Ø 22–28cm × H 10–24cm",
+        "estimatedHours": 5,
+        "difficulty": "Artisan",
+        "productionTip": "Certify lead-free & dishwasher-safe glaze formulations for US/EU tableware compliance; organic fluted rims and raw unglazed foot rings are top boutique sellers."
+      },
+      "salonBadge": "Architectural Digest",
+      "socialSignal": {
+        "platform": "Instagram",
+        "hashtag": "#tamegrouteceramics",
+        "velocityLabel": "+154% 30d"
+      },
+      "huntedBy": "boutique-hunter"
+    },
+    {
+      "id": "tigmi-trading-15384162992377",
+      "title": "Oversized Aluminium Splash Centrepiece",
+      "subtitle": "Evoking the spontaneous movement of a splash of liquid metal, this oversized cast aluminium centrepiece pairs a…",
+      "category": "ceramics",
+      "sourceName": "Tigmi Trading",
+      "sourceDomain": "tigmitrading.com",
+      "sourceChannel": "outlier-website",
+      "sourceUrl": "https://www.tigmitrading.com/products/oversized-aluminium-splash-centrepiece",
+      "imageUrl": "https://cdn.shopify.com/s/files/1/0659/8551/files/26B-HV-PLT-VA-04344-Sculptural-Aluminium-Centrepiece-7163.jpg?v=1796165978",
+      "priceUsd": 779,
+      "priceMad": 7787,
+      "estWorkshopCostMad": 904,
+      "marginMultiplier": 8.6,
+      "trendScore": 97,
+      "isNewModel": true,
+      "isBreakout": true,
+      "isLiveHunted": true,
+      "discoveredAt": "2026-12-26T17:31:32.374Z",
+      "publishedAt": "2026-12-02T10:10:38+11:00",
+      "tags": [
+        "gift-edit-2026",
+        "Homewares",
+        "Sculpture",
+        "Tableware",
+        "Vintage",
+        "Tigmi Trading"
+      ],
+      "atelierSpec": {
+        "technique": "Wheel-thrown white clay with hand-painted mineral cobalt/ochre brushwork",
+        "materials": [
+          "Safi/Fes stoneware clay",
+          "Lead-free food-safe matte/gloss glaze"
+        ],
+        "craftRegion": "Safi",
+        "dimensionsHint": "Ø 22–28cm × H 10–24cm",
+        "estimatedHours": 5,
+        "difficulty": "Artisan",
+        "productionTip": "Certify lead-free & dishwasher-safe glaze formulations for US/EU tableware compliance; organic fluted rims and raw unglazed foot rings are top boutique sellers."
+      },
+      "salonBadge": "Architectural Digest",
+      "socialSignal": {
+        "platform": "Instagram",
+        "hashtag": "#tamegrouteceramics",
+        "velocityLabel": "+154% 30d"
+      },
+      "huntedBy": "boutique-hunter"
+    },
+    {
+      "id": "tigmi-trading-15372074320121",
+      "title": "Vintage Roger Capron Ceramic Tile & Metal Coffee Table",
+      "subtitle": "A striking vintage coffee table attributed to French ceramic artist Roger Capron, featuring a beautifully…",
+      "category": "tabourets",
+      "sourceName": "Tigmi Trading",
+      "sourceDomain": "tigmitrading.com",
+      "sourceChannel": "outlier-website",
+      "sourceUrl": "https://www.tigmitrading.com/products/vintage-roger-capron-ceramic-tile-metal-coffee-table",
+      "imageUrl": "https://cdn.shopify.com/s/files/1/0659/8551/files/26B-FV-TC-AV-04267-Capron-Tiled-Metal-Coffee-Table-6064.jpg?v=1794442763",
+      "priceUsd": 1212,
+      "priceMad": 12116,
+      "estWorkshopCostMad": 1463,
+      "marginMultiplier": 8.3,
+      "trendScore": 97,
+      "isNewModel": true,
+      "isBreakout": true,
+      "isLiveHunted": true,
+      "discoveredAt": "2026-12-26T17:31:32.374Z",
+      "publishedAt": "2026-12-22T15:35:52+11:00",
+      "tags": [
+        "Coffee Table",
+        "coffee-side-table",
+        "DOMESTIC-REMOVALIST",
+        "Living Room",
+        "Office",
+        "Vintage"
+      ],
+      "atelierSpec": {
+        "technique": "Mortise-and-tenon turned laurel/cedar frame with hand-twisted doum cord seat",
+        "materials": [
+          "Seasoned Atlas cedar or laurel wood",
+          "Hand-spun doum palm cord",
+          "Natural beeswax oil"
+        ],
+        "craftRegion": "Marrakech",
+        "dimensionsHint": "H 45cm × W 38cm × D 38cm",
+        "estimatedHours": 7,
+        "difficulty": "Standard",
+        "productionTip": "Kiln-dry wood below 10% moisture to avoid cracking in heated EU/US apartments; satin matte oil finishes outperform glossy varnish with interior designers."
+      },
+      "salonBadge": "Architectural Digest",
+      "socialSignal": {
+        "platform": "Instagram",
+        "hashtag": "#moroccanstool",
+        "velocityLabel": "+118% 30d"
+      },
+      "huntedBy": "boutique-hunter"
+    },
+    {
+      "id": "lrnce-50730",
+      "title": "DÉJEUNER À LA PLAGE 2",
+      "subtitle": "DÉJEUNER À LA PLAGE 2 is handmade in Marrakech, Morocco. The hand-woven tablecloth features multicoloured…",
+      "category": "home-decor",
+      "sourceName": "LRNCE",
+      "sourceDomain": "lrnce.com",
+      "sourceChannel": "outlier-website",
+      "sourceUrl": "https://lrnce.com/shop/textiles/table-linen/dejeuner-a-la-plage-2/",
+      "imageUrl": "https://lrnce.com/wp-content/uploads/2026/11/lrnce-textiles-tablelinen-dejeuneralaplage2.jpg",
+      "priceUsd": 354,
+      "priceMad": 3543,
+      "estWorkshopCostMad": 470,
+      "marginMultiplier": 7.5,
+      "trendScore": 97,
+      "isNewModel": true,
+      "isBreakout": true,
+      "isLiveHunted": true,
+      "discoveredAt": "2026-12-26T17:31:32.374Z",
+      "publishedAt": "2026-12-26T17:31:32.374Z",
+      "tags": [
+        "table linen",
+        "new",
+        "LRNCE",
+        "home decor"
+      ],
+      "atelierSpec": {
+        "technique": "Hand-loomed / hand-finished Moroccan artisanal accent",
+        "materials": [
+          "Natural cotton/wool fibers",
+          "Hand-woven palm or hammered brass detail"
+        ],
+        "craftRegion": "Marrakech",
+        "dimensionsHint": "45 × 45 cm / sculptural tabletop scale",
+        "estimatedHours": 6,
+        "difficulty": "Standard",
+        "productionTip": "Offer cohesive 3-SKU tonal capsules (terracotta, chalk, olive) so concept stores can merchandise a complete shelf story in one Faire order."
+      },
+      "salonBadge": "Paris Concept Favorite",
+      "socialSignal": {
+        "platform": "Instagram",
+        "hashtag": "#lrncemarrakech",
+        "velocityLabel": "+112% 30d"
+      },
+      "huntedBy": "boutique-hunter"
+    },
+    {
+      "id": "lrnce-50741",
+      "title": "GRAPES",
+      "subtitle": "GRAPES is a wall plate hand-made in Marrakech, Morocco using traditional ceramic techniques. The plate has two…",
+      "category": "ceramics",
+      "sourceName": "LRNCE",
+      "sourceDomain": "lrnce.com",
+      "sourceChannel": "outlier-website",
+      "sourceUrl": "https://lrnce.com/shop/ceramics/plates/grapes/",
+      "imageUrl": "https://lrnce.com/wp-content/uploads/2026/11/lrnce-ceramics-plates-grapes.jpg",
+      "priceUsd": 104,
+      "priceMad": 1036,
+      "estWorkshopCostMad": 162,
+      "marginMultiplier": 6.4,
+      "trendScore": 97,
+      "isNewModel": true,
+      "isBreakout": true,
+      "isLiveHunted": true,
+      "discoveredAt": "2026-12-26T17:31:32.374Z",
+      "publishedAt": "2026-12-26T17:31:32.374Z",
+      "tags": [
+        "Tableware",
+        "plates",
+        "new",
+        "LRNCE",
+        "ceramics"
+      ],
+      "atelierSpec": {
+        "technique": "Wheel-thrown white clay with hand-painted mineral cobalt/ochre brushwork",
+        "materials": [
+          "Safi/Fes stoneware clay",
+          "Lead-free food-safe matte/gloss glaze"
+        ],
+        "craftRegion": "Safi",
+        "dimensionsHint": "Ø 22–28cm × H 10–24cm",
+        "estimatedHours": 5,
+        "difficulty": "Artisan",
+        "productionTip": "Certify lead-free & dishwasher-safe glaze formulations for US/EU tableware compliance; organic fluted rims and raw unglazed foot rings are top boutique sellers."
+      },
+      "salonBadge": "Paris Concept Favorite",
+      "socialSignal": {
+        "platform": "Instagram",
+        "hashtag": "#tamegrouteceramics",
+        "velocityLabel": "+154% 30d"
+      },
+      "huntedBy": "boutique-hunter"
+    },
+    {
+      "id": "beni-rugs-6839235510339",
+      "title": "Block Checker - Natual Wool + Sienna",
+      "subtitle": "Atlas_standard curated from Beni Rugs",
+      "category": "rugs",
+      "sourceName": "Beni Rugs",
+      "sourceDomain": "benirugs.com",
+      "sourceChannel": "outlier-website",
+      "sourceUrl": "https://www.benirugs.com/products/blockchecker-natural-wool-sienna",
+      "imageUrl": "https://cdn.shopify.com/s/files/1/1971/1387/products/Block_Checker_0002_Sienna_Natural_Wool_ce67af1a-295b-47a7-b313-6387eb144733.jpg?v=1756687148",
+      "priceUsd": 930,
+      "priceMad": 9300,
+      "estWorkshopCostMad": 2227,
+      "marginMultiplier": 4.2,
+      "trendScore": 97,
+      "isNewModel": true,
+      "isBreakout": true,
+      "isLiveHunted": true,
+      "discoveredAt": "2026-12-26T17:31:32.374Z",
+      "publishedAt": "2026-12-15T11:45:56-05:00",
+      "tags": [
+        "Atlas_standard",
+        "Capsule",
+        "email_rug",
+        "Twists on Classics",
+        "Beni Rugs",
+        "rugs"
+      ],
+      "atelierSpec": {
+        "technique": "High-pile hand-knotted live sheep wool (double-knot Berber weave)",
+        "materials": [
+          "100% highland Atlas wool",
+          "Natural mineral & vegetable dyes",
+          "Cotton warp"
+        ],
+        "craftRegion": "Middle Atlas",
+        "dimensionsHint": "200 × 300 cm (also popular in 80 × 240 cm runner)",
+        "estimatedHours": 85,
+        "difficulty": "Maâlem Master",
+        "productionTip": "Asymmetric architectural color-blocking, checkerboard motifs, and tonal cream-on-ochre reliefs command $1,200–$3,800 retail in New York & Sydney showrooms."
+      },
+      "salonBadge": "NY NOW / AD100",
+      "socialSignal": {
+        "platform": "Instagram",
+        "hashtag": "#beniourain",
+        "velocityLabel": "+142% 30d"
+      },
+      "huntedBy": "boutique-hunter"
+    },
+    {
+      "id": "beni-rugs-15557788926019",
+      "title": "Meridian Runner",
+      "subtitle": "A minimalist design that lets the wool speak for itself.",
+      "category": "rugs",
+      "sourceName": "Beni Rugs",
+      "sourceDomain": "benirugs.com",
+      "sourceChannel": "outlier-website",
+      "sourceUrl": "https://www.benirugs.com/products/meridian-runner",
+      "imageUrl": "https://cdn.shopify.com/s/files/1/1971/1387/files/meridian-runner_card_cf0be1fd-684f-43c2-832d-f894965afc39.jpg?v=1796433260",
+      "priceUsd": 775,
+      "priceMad": 7750,
+      "estWorkshopCostMad": 2010,
+      "marginMultiplier": 3.9,
+      "trendScore": 97,
+      "isNewModel": true,
+      "isBreakout": true,
+      "isLiveHunted": true,
+      "discoveredAt": "2026-12-26T17:31:32.374Z",
+      "publishedAt": "2026-12-04T18:54:26-05:00",
+      "tags": [
+        "capsule:The Originals",
+        "card-rotate",
+        "color:Amber",
+        "color:Avorio",
+        "color:Midnight Black",
+        "color:Natural Wool"
+      ],
+      "atelierSpec": {
+        "technique": "High-pile hand-knotted live sheep wool (double-knot Berber weave)",
+        "materials": [
+          "100% highland Atlas wool",
+          "Natural mineral & vegetable dyes",
+          "Cotton warp"
+        ],
+        "craftRegion": "Middle Atlas",
+        "dimensionsHint": "200 × 300 cm (also popular in 80 × 240 cm runner)",
+        "estimatedHours": 85,
+        "difficulty": "Maâlem Master",
+        "productionTip": "Asymmetric architectural color-blocking, checkerboard motifs, and tonal cream-on-ochre reliefs command $1,200–$3,800 retail in New York & Sydney showrooms."
+      },
+      "salonBadge": "NY NOW / AD100",
+      "socialSignal": {
+        "platform": "Instagram",
+        "hashtag": "#beniourain",
+        "velocityLabel": "+142% 30d"
+      },
+      "huntedBy": "boutique-hunter"
+    },
+    {
+      "id": "beni-rugs-15557727125571",
+      "title": "Key Runner",
+      "subtitle": "Up and down and in and out. Which color combination is the key to your interior?",
+      "category": "rugs",
+      "sourceName": "Beni Rugs",
+      "sourceDomain": "benirugs.com",
+      "sourceChannel": "outlier-website",
+      "sourceUrl": "https://www.benirugs.com/products/key-runner",
+      "imageUrl": "https://cdn.shopify.com/s/files/1/1971/1387/files/key-runner_card_f5a78a16-507f-449b-a5f3-4bb4825d3a46.jpg?v=1796433241",
+      "priceUsd": 775,
+      "priceMad": 7750,
+      "estWorkshopCostMad": 2010,
+      "marginMultiplier": 3.9,
+      "trendScore": 97,
+      "isNewModel": true,
+      "isBreakout": true,
+      "isLiveHunted": true,
+      "discoveredAt": "2026-12-26T17:31:32.374Z",
+      "publishedAt": "2026-12-04T18:54:21-05:00",
+      "tags": [
+        "capsule:Design Studio",
+        "capsule:The Originals",
+        "card-rotate",
+        "color:Agrille",
+        "color:Avorio",
+        "color:Gris Cendre"
+      ],
+      "atelierSpec": {
+        "technique": "High-pile hand-knotted live sheep wool (double-knot Berber weave)",
+        "materials": [
+          "100% highland Atlas wool",
+          "Natural mineral & vegetable dyes",
+          "Cotton warp"
+        ],
+        "craftRegion": "Middle Atlas",
+        "dimensionsHint": "200 × 300 cm (also popular in 80 × 240 cm runner)",
+        "estimatedHours": 85,
+        "difficulty": "Maâlem Master",
+        "productionTip": "Asymmetric architectural color-blocking, checkerboard motifs, and tonal cream-on-ochre reliefs command $1,200–$3,800 retail in New York & Sydney showrooms."
+      },
+      "salonBadge": "NY NOW / AD100",
+      "socialSignal": {
+        "platform": "Instagram",
+        "hashtag": "#beniourain",
+        "velocityLabel": "+142% 30d"
+      },
+      "huntedBy": "boutique-hunter"
+    },
+    {
+      "id": "anchor-raffia-tiered-chandelier",
+      "title": "Essaouira Double-Tier Fringed Raffia Chandelier",
+      "subtitle": "Oversized 60cm combed natural raffia pendant with soft cascading fringe silhouette",
+      "category": "raffia-lamps",
+      "sourceName": "Chabi Chic",
+      "sourceDomain": "chabi-chic.com",
+      "sourceChannel": "tiktok",
+      "sourceUrl": "https://www.chabi-chic.com/collections/luminaires",
+      "imageUrl": "https://images.unsplash.com/photo-1565814329452-e1efa11c5b89?auto=format&fit=crop&w=900&q=80",
+      "priceUsd": 245,
+      "priceMad": 2450,
+      "estWorkshopCostMad": 310,
+      "marginMultiplier": 7.9,
+      "trendScore": 96,
+      "isNewModel": true,
+      "isBreakout": true,
+      "isLiveHunted": true,
+      "discoveredAt": "2026-12-26T17:31:32.374Z",
+      "publishedAt": "2026-12-26T17:31:32.374Z",
+      "tags": [
+        "raffia pendant",
+        "fringed shade",
+        "TikTok viral",
+        "Essaouira"
+      ],
+      "atelierSpec": {
+        "technique": "Hand-knotted double-tier natural raffia over welded iron hoop",
+        "materials": [
+          "Sun-dried Madagascar/Moroccan raffia",
+          "Powder-coated steel armature",
+          "Cotton bias trim"
+        ],
+        "craftRegion": "Essaouira",
+        "dimensionsHint": "Ø 45–60cm × H 38–55cm",
+        "estimatedHours": 9,
+        "difficulty": "Artisan",
+        "productionTip": "Use kiln-dried, uniform pale-wheat raffia strands and collapsible ring frames so pendants flat-pack for US/EU wholesale shipping — cuts air freight by 55%."
+      },
+      "salonBadge": "TikTok Breakout",
+      "socialSignal": {
+        "platform": "TikTok",
+        "hashtag": "#raffialamp",
+        "velocityLabel": "+228% 30d"
+      },
+      "huntedBy": "social-hunter"
+    },
+    {
+      "id": "lrnce-50819",
+      "title": "THE FRUIT FOUNTAIN",
+      "subtitle": "THE FRUIT FOUNTAIN is hand-made in Marrakech, Morocco using traditional ceramic techniques.",
+      "category": "ceramics",
+      "sourceName": "LRNCE",
+      "sourceDomain": "lrnce.com",
+      "sourceChannel": "outlier-website",
+      "sourceUrl": "https://lrnce.com/shop/ceramics/bowls/the-fruit-fountain/",
+      "imageUrl": "https://lrnce.com/wp-content/uploads/2026/11/lrnce-ceramics-tableware-thefruitfountain-.jpg",
+      "priceUsd": 349,
+      "priceMad": 3488,
+      "estWorkshopCostMad": 431,
+      "marginMultiplier": 8.1,
+      "trendScore": 95,
+      "isNewModel": true,
+      "isBreakout": true,
+      "isLiveHunted": true,
+      "discoveredAt": "2026-12-26T17:31:32.374Z",
+      "publishedAt": "2026-12-26T17:31:32.374Z",
+      "tags": [
+        "ceramics",
+        "bowls",
+        "Holiday",
+        "new",
+        "LRNCE"
+      ],
+      "atelierSpec": {
+        "technique": "Wheel-thrown white clay with hand-painted mineral cobalt/ochre brushwork",
+        "materials": [
+          "Safi/Fes stoneware clay",
+          "Lead-free food-safe matte/gloss glaze"
+        ],
+        "craftRegion": "Safi",
+        "dimensionsHint": "Ø 22–28cm × H 10–24cm",
+        "estimatedHours": 5,
+        "difficulty": "Artisan",
+        "productionTip": "Certify lead-free & dishwasher-safe glaze formulations for US/EU tableware compliance; organic fluted rims and raw unglazed foot rings are top boutique sellers."
+      },
+      "salonBadge": "Paris Concept Favorite",
+      "socialSignal": {
+        "platform": "Instagram",
+        "hashtag": "#tamegrouteceramics",
+        "velocityLabel": "+154% 30d"
+      },
+      "huntedBy": "boutique-hunter"
+    },
+    {
+      "id": "tigmi-trading-15436364316921",
+      "title": "Ondina Ceramic Vessel",
+      "subtitle": "A sculptural ceramic vessel by Northern Rivers artists Mitch and Rebekah Parry of Pazzalotti. Its compact,…",
+      "category": "ceramics",
+      "sourceName": "Tigmi Trading",
+      "sourceDomain": "tigmitrading.com",
+      "sourceChannel": "outlier-website",
+      "sourceUrl": "https://www.tigmitrading.com/products/ondina-ceramic-vessel",
+      "imageUrl": "https://cdn.shopify.com/s/files/1/0659/8551/files/PAZA04455-O-Ondina-Glazed-Ceramic-3240.jpg?v=1796253318",
+      "priceUsd": 262,
+      "priceMad": 2620,
+      "estWorkshopCostMad": 336,
+      "marginMultiplier": 7.8,
+      "trendScore": 95,
+      "isNewModel": true,
+      "isBreakout": true,
+      "isLiveHunted": true,
+      "discoveredAt": "2026-12-26T17:31:32.374Z",
+      "publishedAt": "2026-12-03T14:05:30+11:00",
+      "tags": [
+        "Art",
+        "Bedroom",
+        "Best Seller",
+        "gift-edit-2026",
+        "Homewares",
+        "Kitchen"
+      ],
+      "atelierSpec": {
+        "technique": "Wood-fired clay wheel-thrown & dipped in copper-oxide manganese glaze",
+        "materials": [
+          "Draa Valley iron-rich clay",
+          "Lead-free copper oxide glaze"
+        ],
+        "craftRegion": "Tamegroute",
+        "dimensionsHint": "Ø 22–28cm × H 10–24cm",
+        "estimatedHours": 5,
+        "difficulty": "Artisan",
+        "productionTip": "Certify lead-free & dishwasher-safe glaze formulations for US/EU tableware compliance; organic fluted rims and raw unglazed foot rings are top boutique sellers."
+      },
+      "salonBadge": "Architectural Digest",
+      "socialSignal": {
+        "platform": "Instagram",
+        "hashtag": "#tamegrouteceramics",
+        "velocityLabel": "+154% 30d"
+      },
+      "huntedBy": "boutique-hunter"
+    },
+    {
+      "id": "anchor-babouche-square-suede",
+      "title": "Modern Square-Toe Terracotta Suede Street Babouche",
+      "subtitle": "Cushioned crepe-sole babouche mule in velvety terracotta suede designed for city pavement",
+      "category": "babouches",
+      "sourceName": "Who's Next Paris",
+      "sourceDomain": "whosnext.com",
+      "sourceChannel": "tiktok",
+      "sourceUrl": "https://www.tiktok.com/tag/moroccanbabouche",
+      "imageUrl": "https://images.unsplash.com/photo-1543163521-1bf539c55dd2?auto=format&fit=crop&w=900&q=80",
+      "priceUsd": 128,
+      "priceMad": 1280,
+      "estWorkshopCostMad": 190,
+      "marginMultiplier": 6.7,
+      "trendScore": 95,
+      "isNewModel": true,
+      "isBreakout": true,
+      "isLiveHunted": true,
+      "discoveredAt": "2026-12-26T17:31:32.374Z",
+      "publishedAt": "2026-12-26T17:31:32.374Z",
+      "tags": [
+        "babouche",
+        "square toe",
+        "suede mule",
+        "TikTok viral"
+      ],
+      "atelierSpec": {
+        "technique": "Hand-lasted raffia/suede upper stitched onto cushioned leather footbed",
+        "materials": [
+          "Supple drum-dyed goatskin leather",
+          "Memory-foam leather insole",
+          "Anti-slip crepe outsole"
+        ],
+        "craftRegion": "Marrakech",
+        "dimensionsHint": "EU 36–45 (true-to-size European last)",
+        "estimatedHours": 4,
+        "difficulty": "Standard",
+        "productionTip": "Modern street-wearable babouches with a 5mm stitched crepe outsole and square or softly tapered toe sell 3× faster on Faire than thin indoor-only soles."
+      },
+      "salonBadge": "Who's Next Breakout",
+      "socialSignal": {
+        "platform": "TikTok",
+        "hashtag": "#moroccanbabouche",
+        "velocityLabel": "+196% 30d"
+      },
+      "huntedBy": "social-hunter"
+    },
+    {
+      "id": "chabi-chic-15407830008191",
+      "title": "GRAND PICHET",
+      "subtitle": "Découvrez notre GRAND PICHET 70's, un élégant accessoire pour votre table. Idéal pour servir de l'eau ou des jus,…",
+      "category": "ceramics",
+      "sourceName": "Chabi Chic",
+      "sourceDomain": "chabi-chic.com",
+      "sourceChannel": "outlier-website",
+      "sourceUrl": "https://www.chabi-chic.com/products/grand-pichet-70s",
+      "imageUrl": "https://cdn.shopify.com/s/files/1/0431/2085/files/image_3e4d4059-4b85-4c72-91e5-62a8c26916f5.webp?v=1777908996",
+      "priceUsd": 82,
+      "priceMad": 818,
+      "estWorkshopCostMad": 138,
+      "marginMultiplier": 5.9,
+      "trendScore": 95,
+      "isNewModel": true,
+      "isBreakout": true,
+      "isLiveHunted": true,
+      "discoveredAt": "2026-12-26T17:31:32.374Z",
+      "publishedAt": "2026-12-01T16:00:54+00:00",
+      "tags": [
+        "70'S",
+        "CARAFES ET THEIERES",
+        "pichet",
+        "Chabi Chic",
+        "ceramics"
+      ],
+      "atelierSpec": {
+        "technique": "Wheel-thrown white clay with hand-painted mineral cobalt/ochre brushwork",
+        "materials": [
+          "Safi/Fes stoneware clay",
+          "Lead-free food-safe matte/gloss glaze"
+        ],
+        "craftRegion": "Safi",
+        "dimensionsHint": "Ø 22–28cm × H 10–24cm",
+        "estimatedHours": 5,
+        "difficulty": "Artisan",
+        "productionTip": "Certify lead-free & dishwasher-safe glaze formulations for US/EU tableware compliance; organic fluted rims and raw unglazed foot rings are top boutique sellers."
+      },
+      "salonBadge": "Maison&Objet Outlier",
+      "socialSignal": {
+        "platform": "Instagram",
+        "hashtag": "#tamegrouteceramics",
+        "velocityLabel": "+154% 30d"
+      },
+      "huntedBy": "boutique-hunter"
+    },
+    {
+      "id": "anchor-cuivre-mankouch-pendant",
+      "title": "Mankouch Architectural Pierced Brass Dome Pendant",
+      "subtitle": "Sculptural satin-brushed brass dome with minimalist geometric micro-perforations for warm architectural glow",
+      "category": "cuivre-lamps",
+      "sourceName": "Moroccan Bazaar",
+      "sourceDomain": "moroccanbazaar.co.uk",
+      "sourceChannel": "trade-salon",
+      "sourceUrl": "https://moroccanbazaar.co.uk/product-category/lighting/",
+      "imageUrl": "https://images.unsplash.com/photo-1513506003901-1e6a229e2d15?auto=format&fit=crop&w=900&q=80",
+      "priceUsd": 295,
+      "priceMad": 2950,
+      "estWorkshopCostMad": 520,
+      "marginMultiplier": 5.7,
+      "trendScore": 95,
+      "isNewModel": true,
+      "isBreakout": true,
+      "isLiveHunted": true,
+      "discoveredAt": "2026-12-26T17:31:32.374Z",
+      "publishedAt": "2026-12-26T17:31:32.374Z",
+      "tags": [
+        "brass pendant",
+        "mankouch",
+        "NY NOW",
+        "Marrakech lighting"
+      ],
+      "atelierSpec": {
+        "technique": "Hand-pierced & chiselled solid brass (Mankouch)",
+        "materials": [
+          "Solid sheet brass (CuZn37)",
+          "Aged antique patina",
+          "CE/UL E27 ceramic socket"
+        ],
+        "craftRegion": "Marrakech",
+        "dimensionsHint": "Ø 34–42cm × H 45cm",
+        "estimatedHours": 18,
+        "difficulty": "Maâlem Master",
+        "productionTip": "Export-ready buyers at NY NOW & Maison&Objet pay 40%+ more for raw unlacquered satin brass with pre-wired UL/CE cloth cords and subtle architectural perforations instead of busy tourist motifs."
+      },
+      "salonBadge": "NY NOW Featured",
+      "socialSignal": {
+        "platform": "TikTok",
+        "hashtag": "#moroccanbrass",
+        "velocityLabel": "+184% 30d"
+      },
+      "huntedBy": "salon-hunter"
+    },
+    {
+      "id": "lrnce-50733",
+      "title": "FOREST SHADE",
+      "subtitle": "FOREST SHADE is hand-made in Marrrakech, Morocco using traditional ceramic techniques. The design has been…",
+      "category": "cuivre-lamps",
+      "sourceName": "LRNCE",
+      "sourceDomain": "lrnce.com",
+      "sourceChannel": "outlier-website",
+      "sourceUrl": "https://lrnce.com/shop/ceramics/candles/forest-shade/",
+      "imageUrl": "https://lrnce.com/wp-content/uploads/2026/11/lrnce-ceramics-candles-forestshade-.jpg",
+      "priceUsd": 82,
+      "priceMad": 818,
+      "estWorkshopCostMad": 280,
+      "marginMultiplier": 2.9,
+      "trendScore": 95,
+      "isNewModel": true,
+      "isBreakout": true,
+      "isLiveHunted": true,
+      "discoveredAt": "2026-12-26T17:31:32.374Z",
+      "publishedAt": "2026-12-26T17:31:32.374Z",
+      "tags": [
+        "Candles",
+        "Holiday",
+        "new",
+        "LRNCE",
+        "cuivre lamps"
+      ],
+      "atelierSpec": {
+        "technique": "Hand-hammered spun brass & patinated copper",
+        "materials": [
+          "Solid sheet brass (CuZn37)",
+          "Aged antique patina",
+          "CE/UL E27 ceramic socket"
+        ],
+        "craftRegion": "Marrakech",
+        "dimensionsHint": "Ø 34–42cm × H 45cm",
+        "estimatedHours": 11,
+        "difficulty": "Artisan",
+        "productionTip": "Export-ready buyers at NY NOW & Maison&Objet pay 40%+ more for raw unlacquered satin brass with pre-wired UL/CE cloth cords and subtle architectural perforations instead of busy tourist motifs."
+      },
+      "salonBadge": "Paris Concept Favorite",
+      "socialSignal": {
+        "platform": "TikTok",
+        "hashtag": "#moroccanbrass",
+        "velocityLabel": "+168% 30d"
+      },
+      "huntedBy": "boutique-hunter"
+    },
+    {
+      "id": "tigmi-trading-9256239726841",
+      "title": "Greek Amphora Vessel 02",
+      "subtitle": "Sourced from Athens, this amphora vessel reflects the enduring ceramic heritage of Greece. Finished in a…",
+      "category": "ceramics",
+      "sourceName": "Tigmi Trading",
+      "sourceDomain": "tigmitrading.com",
+      "sourceChannel": "outlier-website",
+      "sourceUrl": "https://www.tigmitrading.com/products/greek-amphora-vessel-02",
+      "imageUrl": "https://cdn.shopify.com/s/files/1/0659/8551/files/26A-CE-VES-ML-03739-Greek-Amphora-Vessel-02-9787.jpg?v=1771803023",
+      "priceUsd": 411,
+      "priceMad": 4115,
+      "estWorkshopCostMad": 500,
+      "marginMultiplier": 8.2,
+      "trendScore": 94,
+      "isNewModel": true,
+      "isBreakout": true,
+      "isLiveHunted": true,
+      "discoveredAt": "2026-12-26T17:31:32.374Z",
+      "publishedAt": "2026-12-07T10:35:06+11:00",
+      "tags": [
+        "Art",
+        "Bedroom",
+        "European Classics",
+        "Homewares",
+        "kitchen + dining",
+        "Living Room"
+      ],
+      "atelierSpec": {
+        "technique": "Wheel-thrown white clay with hand-painted mineral cobalt/ochre brushwork",
+        "materials": [
+          "Safi/Fes stoneware clay",
+          "Lead-free food-safe matte/gloss glaze"
+        ],
+        "craftRegion": "Safi",
+        "dimensionsHint": "Ø 22–28cm × H 10–24cm",
+        "estimatedHours": 5,
+        "difficulty": "Artisan",
+        "productionTip": "Certify lead-free & dishwasher-safe glaze formulations for US/EU tableware compliance; organic fluted rims and raw unglazed foot rings are top boutique sellers."
+      },
+      "salonBadge": "Architectural Digest",
+      "socialSignal": {
+        "platform": "Instagram",
+        "hashtag": "#tamegrouteceramics",
+        "velocityLabel": "+154% 30d"
+      },
+      "huntedBy": "boutique-hunter"
+    },
+    {
+      "id": "tigmi-trading-15436366250233",
+      "title": "Skymatter II Ceramic Vessel",
+      "subtitle": "A sculptural ceramic vessel by Northern Rivers artists Mitch and Rebekah Parry of Pazzalotti. Its rounded,…",
+      "category": "ceramics",
+      "sourceName": "Tigmi Trading",
+      "sourceDomain": "tigmitrading.com",
+      "sourceChannel": "outlier-website",
+      "sourceUrl": "https://www.tigmitrading.com/products/skymatter-ii-ceramic-vessel",
+      "imageUrl": "https://cdn.shopify.com/s/files/1/0659/8551/files/PAZA04454-O-Skymatter-II-Glazed-Ceramic-3277.jpg?v=1796258425",
+      "priceUsd": 405,
+      "priceMad": 4050,
+      "estWorkshopCostMad": 493,
+      "marginMultiplier": 8.2,
+      "trendScore": 94,
+      "isNewModel": true,
+      "isBreakout": true,
+      "isLiveHunted": true,
+      "discoveredAt": "2026-12-26T17:31:32.374Z",
+      "publishedAt": "2026-12-03T14:05:30+11:00",
+      "tags": [
+        "Art",
+        "Bedroom",
+        "Best Seller",
+        "gift-edit-2026",
+        "Homewares",
+        "Kitchen"
+      ],
+      "atelierSpec": {
+        "technique": "Wood-fired clay wheel-thrown & dipped in copper-oxide manganese glaze",
+        "materials": [
+          "Draa Valley iron-rich clay",
+          "Lead-free copper oxide glaze"
+        ],
+        "craftRegion": "Tamegroute",
+        "dimensionsHint": "Ø 22–28cm × H 10–24cm",
+        "estimatedHours": 5,
+        "difficulty": "Artisan",
+        "productionTip": "Certify lead-free & dishwasher-safe glaze formulations for US/EU tableware compliance; organic fluted rims and raw unglazed foot rings are top boutique sellers."
+      },
+      "salonBadge": "Architectural Digest",
+      "socialSignal": {
+        "platform": "Instagram",
+        "hashtag": "#tamegrouteceramics",
+        "velocityLabel": "+154% 30d"
+      },
+      "huntedBy": "boutique-hunter"
+    },
+    {
+      "id": "tigmi-trading-15436356944121",
+      "title": "Amarena Ceramic Vessel",
+      "subtitle": "A sculptural ceramic vessel by Northern Rivers artists Mitch and Rebekah Parry of Pazzalotti. Its generous,…",
+      "category": "ceramics",
+      "sourceName": "Tigmi Trading",
+      "sourceDomain": "tigmitrading.com",
+      "sourceChannel": "outlier-website",
+      "sourceUrl": "https://www.tigmitrading.com/products/amarena-ceramic-vessel",
+      "imageUrl": "https://cdn.shopify.com/s/files/1/0659/8551/files/PAZA04456-O-Amarena-Glazed-Ceramic-7182.jpg?v=1796252708",
+      "priceUsd": 952,
+      "priceMad": 9523,
+      "estWorkshopCostMad": 1095,
+      "marginMultiplier": 8.7,
+      "trendScore": 93,
+      "isNewModel": true,
+      "isBreakout": true,
+      "isLiveHunted": true,
+      "discoveredAt": "2026-12-26T17:31:32.374Z",
+      "publishedAt": "2026-12-03T14:05:28+11:00",
+      "tags": [
+        "Art",
+        "Bedroom",
+        "Best Seller",
+        "gift-edit-2026",
+        "Homewares",
+        "Kitchen"
+      ],
+      "atelierSpec": {
+        "technique": "Wood-fired clay wheel-thrown & dipped in copper-oxide manganese glaze",
+        "materials": [
+          "Draa Valley iron-rich clay",
+          "Lead-free copper oxide glaze"
+        ],
+        "craftRegion": "Tamegroute",
+        "dimensionsHint": "Ø 22–28cm × H 10–24cm",
+        "estimatedHours": 5,
+        "difficulty": "Artisan",
+        "productionTip": "Certify lead-free & dishwasher-safe glaze formulations for US/EU tableware compliance; organic fluted rims and raw unglazed foot rings are top boutique sellers."
+      },
+      "salonBadge": "Architectural Digest",
+      "socialSignal": {
+        "platform": "Instagram",
+        "hashtag": "#tamegrouteceramics",
+        "velocityLabel": "+154% 30d"
+      },
+      "huntedBy": "boutique-hunter"
+    },
+    {
+      "id": "tigmi-trading-15436366840057",
+      "title": "Electra Ceramic Vessel",
+      "subtitle": "A sculptural ceramic vessel by Northern Rivers artists Mitch and Rebekah Parry of Pazzalotti. Its elongated,…",
+      "category": "ceramics",
+      "sourceName": "Tigmi Trading",
+      "sourceDomain": "tigmitrading.com",
+      "sourceChannel": "outlier-website",
+      "sourceUrl": "https://www.tigmitrading.com/products/electra-ceramic-vessel",
+      "imageUrl": "https://cdn.shopify.com/s/files/1/0659/8551/files/PAZA04458-O-Electra-Glazed-Ceramic-3254.jpg?v=1796259188",
+      "priceUsd": 595,
+      "priceMad": 5954,
+      "estWorkshopCostMad": 703,
+      "marginMultiplier": 8.5,
+      "trendScore": 93,
+      "isNewModel": true,
+      "isBreakout": true,
+      "isLiveHunted": true,
+      "discoveredAt": "2026-12-26T17:31:32.374Z",
+      "publishedAt": "2026-12-03T14:05:32+11:00",
+      "tags": [
+        "Art",
+        "Bedroom",
+        "Best Seller",
+        "gift-edit-2026",
+        "Homewares",
+        "Kitchen"
+      ],
+      "atelierSpec": {
+        "technique": "Wheel-thrown white clay with hand-painted mineral cobalt/ochre brushwork",
+        "materials": [
+          "Safi/Fes stoneware clay",
+          "Lead-free food-safe matte/gloss glaze"
+        ],
+        "craftRegion": "Safi",
+        "dimensionsHint": "Ø 22–28cm × H 10–24cm",
+        "estimatedHours": 5,
+        "difficulty": "Artisan",
+        "productionTip": "Certify lead-free & dishwasher-safe glaze formulations for US/EU tableware compliance; organic fluted rims and raw unglazed foot rings are top boutique sellers."
+      },
+      "salonBadge": "Architectural Digest",
+      "socialSignal": {
+        "platform": "Instagram",
+        "hashtag": "#tamegrouteceramics",
+        "velocityLabel": "+154% 30d"
+      },
+      "huntedBy": "boutique-hunter"
+    },
+    {
+      "id": "tigmi-trading-9256239792377",
+      "title": "Greek Amphora Vessel 01",
+      "subtitle": "Sourced from Athens, this amphora vessel reflects the enduring ceramic heritage of Greece. Finished in a…",
+      "category": "ceramics",
+      "sourceName": "Tigmi Trading",
+      "sourceDomain": "tigmitrading.com",
+      "sourceChannel": "outlier-website",
+      "sourceUrl": "https://www.tigmitrading.com/products/greek-amphora-vessel-01",
+      "imageUrl": "https://cdn.shopify.com/s/files/1/0659/8551/files/26A-CE-VES-ML-03738-Greek-Amphora-Vessel-01-9810.jpg?v=1771802401",
+      "priceUsd": 411,
+      "priceMad": 4115,
+      "estWorkshopCostMad": 500,
+      "marginMultiplier": 8.2,
+      "trendScore": 93,
+      "isNewModel": true,
+      "isBreakout": true,
+      "isLiveHunted": true,
+      "discoveredAt": "2026-12-26T17:31:32.374Z",
+      "publishedAt": "2026-12-07T10:35:13+11:00",
+      "tags": [
+        "Art",
+        "Bedroom",
+        "European Classics",
+        "Homewares",
+        "kitchen + dining",
+        "Living Room"
+      ],
+      "atelierSpec": {
+        "technique": "Wheel-thrown white clay with hand-painted mineral cobalt/ochre brushwork",
+        "materials": [
+          "Safi/Fes stoneware clay",
+          "Lead-free food-safe matte/gloss glaze"
+        ],
+        "craftRegion": "Safi",
+        "dimensionsHint": "Ø 22–28cm × H 10–24cm",
+        "estimatedHours": 5,
+        "difficulty": "Artisan",
+        "productionTip": "Certify lead-free & dishwasher-safe glaze formulations for US/EU tableware compliance; organic fluted rims and raw unglazed foot rings are top boutique sellers."
+      },
+      "salonBadge": "Architectural Digest",
+      "socialSignal": {
+        "platform": "Instagram",
+        "hashtag": "#tamegrouteceramics",
+        "velocityLabel": "+154% 30d"
+      },
+      "huntedBy": "boutique-hunter"
+    },
+    {
+      "id": "anchor-leather-braided-belt",
+      "title": "Fes Hand-Braided Vegetable Leather & Cast Brass Belt",
+      "subtitle": "Supple cognac woven leather waist belt with bespoke hammered solid brass horseshoe buckle",
+      "category": "leather-bags-belts",
+      "sourceName": "Who's Next Paris",
+      "sourceDomain": "whosnext.com",
+      "sourceChannel": "trade-salon",
+      "sourceUrl": "https://whosnext.com",
+      "imageUrl": "https://images.unsplash.com/photo-1624222247344-550fb60583dc?auto=format&fit=crop&w=900&q=80",
+      "priceUsd": 118,
+      "priceMad": 1180,
+      "estWorkshopCostMad": 185,
+      "marginMultiplier": 6.4,
+      "trendScore": 93,
+      "isNewModel": true,
+      "isBreakout": true,
+      "isLiveHunted": true,
+      "discoveredAt": "2026-12-26T17:31:32.374Z",
+      "publishedAt": "2026-12-26T17:31:32.374Z",
+      "tags": [
+        "leather belt",
+        "braided leather",
+        "Who's Next",
+        "Fes leather"
+      ],
+      "atelierSpec": {
+        "technique": "Hand-braided vegetable-tanned strap with cast solid-brass buckle",
+        "materials": [
+          "Fes vegetable-tanned full-grain leather",
+          "Solid cast brass hardware",
+          "Organic cotton lining"
+        ],
+        "craftRegion": "Fes",
+        "dimensionsHint": "Width 3.0–3.8cm × Length 85–115cm",
+        "estimatedHours": 4,
+        "difficulty": "Artisan",
+        "productionTip": "Eliminate traditional tannery odor using modern mimosa/chestnut vegetable tanning and finish edges with beeswax — Who's Next Paris buyers prioritize clean smell and solid brass hardware."
+      },
+      "salonBadge": "Who's Next Paris",
+      "socialSignal": {
+        "platform": "Instagram",
+        "hashtag": "#braidedbelt",
+        "velocityLabel": "+148% 30d"
+      },
+      "huntedBy": "salon-hunter"
+    },
+    {
+      "id": "tigmi-trading-15429935137017",
+      "title": "Mid Century Ribbed Ice-Glass Long Wall Sconce by Glashütte Limburg",
+      "subtitle": "A distinctive piece of mid-century German lighting by Glashütte Limburg. The elongated ice glass shade is defined…",
+      "category": "cuivre-lamps",
+      "sourceName": "Tigmi Trading",
+      "sourceDomain": "tigmitrading.com",
+      "sourceChannel": "outlier-website",
+      "sourceUrl": "https://www.tigmitrading.com/products/mid-century-ribbed-ice-glass-long-wall-sconce-by-glashutte-limburg",
+      "imageUrl": "https://cdn.shopify.com/s/files/1/0659/8551/files/26B-LV-SC-VA-04362-1960s-Murano-Glass-Long-Sconce-7001.jpg?v=1796095533",
+      "priceUsd": 1385,
+      "priceMad": 13845,
+      "estWorkshopCostMad": 1713,
+      "marginMultiplier": 8.1,
+      "trendScore": 92,
+      "isNewModel": true,
+      "isBreakout": true,
+      "isLiveHunted": true,
+      "discoveredAt": "2026-12-26T17:31:32.374Z",
+      "publishedAt": "2026-12-01T14:32:28+11:00",
+      "tags": [
+        "Wall Lighting",
+        "Tigmi Trading",
+        "cuivre lamps"
+      ],
+      "atelierSpec": {
+        "technique": "Hand-hammered spun brass & patinated copper",
+        "materials": [
+          "Solid sheet brass (CuZn37)",
+          "Aged antique patina",
+          "CE/UL E27 ceramic socket"
+        ],
+        "craftRegion": "Marrakech",
+        "dimensionsHint": "H 32cm × W 18cm × D 12cm",
+        "estimatedHours": 11,
+        "difficulty": "Artisan",
+        "productionTip": "Export-ready buyers at NY NOW & Maison&Objet pay 40%+ more for raw unlacquered satin brass with pre-wired UL/CE cloth cords and subtle architectural perforations instead of busy tourist motifs."
+      },
+      "salonBadge": "Architectural Digest",
+      "socialSignal": {
+        "platform": "TikTok",
+        "hashtag": "#moroccanbrass",
+        "velocityLabel": "+168% 30d"
+      },
+      "huntedBy": "boutique-hunter"
+    },
+    {
+      "id": "anchor-raffia-mushroom-table",
+      "title": "Sculpted Raffia & Ceramic Mushroom Table Lamp",
+      "subtitle": "Braided pale-wheat raffia dome paired with raw terracotta base for warm bedside glow",
+      "category": "raffia-lamps",
+      "sourceName": "Who's Next Paris",
+      "sourceDomain": "whosnext.com",
+      "sourceChannel": "trade-salon",
+      "sourceUrl": "https://whosnext.com",
+      "imageUrl": "https://images.unsplash.com/photo-1507473885765-e6ed057f782c?auto=format&fit=crop&w=900&q=80",
+      "priceUsd": 185,
+      "priceMad": 1850,
+      "estWorkshopCostMad": 270,
+      "marginMultiplier": 6.9,
+      "trendScore": 92,
+      "isNewModel": true,
+      "isBreakout": true,
+      "isLiveHunted": true,
+      "discoveredAt": "2026-12-26T17:31:32.374Z",
+      "publishedAt": "2026-12-26T17:31:32.374Z",
+      "tags": [
+        "raffia lamp",
+        "table lamp",
+        "Who's Next",
+        "natural fiber"
+      ],
+      "atelierSpec": {
+        "technique": "Tightly braided palm-leaf & combed raffia crochet weave",
+        "materials": [
+          "Sun-dried Madagascar/Moroccan raffia",
+          "Powder-coated steel armature",
+          "Cotton bias trim"
+        ],
+        "craftRegion": "Essaouira",
+        "dimensionsHint": "Ø 45–60cm × H 38–55cm",
+        "estimatedHours": 9,
+        "difficulty": "Artisan",
+        "productionTip": "Use kiln-dried, uniform pale-wheat raffia strands and collapsible ring frames so pendants flat-pack for US/EU wholesale shipping — cuts air freight by 55%."
+      },
+      "salonBadge": "Who's Next Paris",
+      "socialSignal": {
+        "platform": "Instagram",
+        "hashtag": "#raphialamp",
+        "velocityLabel": "+165% 30d"
+      },
+      "huntedBy": "salon-hunter"
+    },
+    {
+      "id": "anchor-raffia-dome-wall-sconce",
+      "title": "Woven Doum & Raffia Scalloped Wall Sconce",
+      "subtitle": "Hand-crocheted petal-edge raffia wall sconce for coastal and Mediterranean interiors",
+      "category": "raffia-lamps",
+      "sourceName": "Faire Wholesale Radar",
+      "sourceDomain": "faire.com",
+      "sourceChannel": "faire-wholesale",
+      "sourceUrl": "https://www.faire.com/search?q=moroccan+raffia+lamp",
+      "imageUrl": "https://images.unsplash.com/photo-1513506003901-1e6a229e2d15?auto=format&fit=crop&w=900&q=80",
+      "priceUsd": 148,
+      "priceMad": 1480,
+      "estWorkshopCostMad": 210,
+      "marginMultiplier": 7,
+      "trendScore": 91,
+      "isNewModel": true,
+      "isBreakout": true,
+      "isLiveHunted": true,
+      "discoveredAt": "2026-12-26T17:31:32.374Z",
+      "publishedAt": "2026-12-26T17:31:32.374Z",
+      "tags": [
+        "scalloped raffia",
+        "wall sconce",
+        "doum",
+        "Faire"
+      ],
+      "atelierSpec": {
+        "technique": "Tightly braided palm-leaf & combed raffia crochet weave",
+        "materials": [
+          "Sun-dried Madagascar/Moroccan raffia",
+          "Powder-coated steel armature",
+          "Cotton bias trim"
+        ],
+        "craftRegion": "Essaouira",
+        "dimensionsHint": "Ø 45–60cm × H 38–55cm",
+        "estimatedHours": 9,
+        "difficulty": "Artisan",
+        "productionTip": "Use kiln-dried, uniform pale-wheat raffia strands and collapsible ring frames so pendants flat-pack for US/EU wholesale shipping — cuts air freight by 55%."
+      },
+      "salonBadge": "Faire Top Seller",
+      "socialSignal": {
+        "platform": "Instagram",
+        "hashtag": "#raffiasconce",
+        "velocityLabel": "+141% 30d"
+      },
+      "huntedBy": "social-hunter"
+    },
+    {
+      "id": "anchor-leather-saddle-tote",
+      "title": "Atelier Sculpted Cognac Saddle-Stitched Leather Tote",
+      "subtitle": "Architectural unlined vegetable-tanned leather cabas with brass studs and rolled bridle handles",
+      "category": "leather-bags-belts",
+      "sourceName": "Kessy Beldi Radar",
+      "sourceDomain": "kessybeldi.com",
+      "sourceChannel": "trade-salon",
+      "sourceUrl": "https://whosnext.com",
+      "imageUrl": "https://images.unsplash.com/photo-1590874103328-eac38a683ce7?auto=format&fit=crop&w=900&q=80",
+      "priceUsd": 265,
+      "priceMad": 2650,
+      "estWorkshopCostMad": 490,
+      "marginMultiplier": 5.4,
+      "trendScore": 91,
+      "isNewModel": true,
+      "isBreakout": true,
+      "isLiveHunted": true,
+      "discoveredAt": "2026-12-26T17:31:32.374Z",
+      "publishedAt": "2026-12-26T17:31:32.374Z",
+      "tags": [
+        "leather tote",
+        "cabas cuir",
+        "vegetable tanned",
+        "Fes"
+      ],
+      "atelierSpec": {
+        "technique": "Saddle-stitched full-grain leather with reinforced hand-burnished edges",
+        "materials": [
+          "Fes vegetable-tanned full-grain leather",
+          "Solid cast brass hardware",
+          "Organic cotton lining"
+        ],
+        "craftRegion": "Fes",
+        "dimensionsHint": "W 34cm × H 26cm × D 13cm",
+        "estimatedHours": 10,
+        "difficulty": "Artisan",
+        "productionTip": "Eliminate traditional tannery odor using modern mimosa/chestnut vegetable tanning and finish edges with beeswax — Who's Next Paris buyers prioritize clean smell and solid brass hardware."
+      },
+      "salonBadge": "Who's Next Outlier",
+      "socialSignal": {
+        "platform": "Instagram",
+        "hashtag": "#moroccanleather",
+        "velocityLabel": "+132% 30d"
+      },
+      "huntedBy": "salon-hunter"
+    },
+    {
+      "id": "anchor-leather-raffia-clutch",
+      "title": "Woven Raffia & Chestnut Leather Foldover Clutch",
+      "subtitle": "Resort-ready structured palm weave pouch trimmed in hand-burnished Fes saddle leather",
+      "category": "leather-bags-belts",
+      "sourceName": "Faire Wholesale Radar",
+      "sourceDomain": "faire.com",
+      "sourceChannel": "faire-wholesale",
+      "sourceUrl": "https://www.faire.com/search?q=moroccan+leather+bag",
+      "imageUrl": "https://images.unsplash.com/photo-1548036328-c9fa89d128fa?auto=format&fit=crop&w=900&q=80",
+      "priceUsd": 135,
+      "priceMad": 1350,
+      "estWorkshopCostMad": 230,
+      "marginMultiplier": 5.9,
+      "trendScore": 89,
+      "isNewModel": true,
+      "isBreakout": true,
+      "isLiveHunted": true,
+      "discoveredAt": "2026-12-26T17:31:32.374Z",
+      "publishedAt": "2026-12-26T17:31:32.374Z",
+      "tags": [
+        "leather clutch",
+        "raffia trim",
+        "Faire Top Seller"
+      ],
+      "atelierSpec": {
+        "technique": "Saddle-stitched full-grain leather with reinforced hand-burnished edges",
+        "materials": [
+          "Fes vegetable-tanned full-grain leather",
+          "Solid cast brass hardware",
+          "Organic cotton lining"
+        ],
+        "craftRegion": "Fes",
+        "dimensionsHint": "W 34cm × H 26cm × D 13cm",
+        "estimatedHours": 10,
+        "difficulty": "Artisan",
+        "productionTip": "Eliminate traditional tannery odor using modern mimosa/chestnut vegetable tanning and finish edges with beeswax — Who's Next Paris buyers prioritize clean smell and solid brass hardware."
+      },
+      "salonBadge": "Faire Top Seller",
+      "socialSignal": {
+        "platform": "TikTok",
+        "hashtag": "#raffiaclutch",
+        "velocityLabel": "+151% 30d"
+      },
+      "huntedBy": "social-hunter"
+    }
+  ],
+  "runSummary": {
+    "runId": "cloud-1798306292374",
+    "startedAt": "2026-12-26T17:31:32.374Z",
+    "completedAt": "2026-12-26T17:31:44.428Z",
+    "trigger": "seed-live",
+    "durationMs": 12054,
+    "sourcesScanned": 7,
+    "sourcesSucceeded": 6,
+    "totalModels": 58,
+    "newModelsFound": 4,
+    "aiSynthesisUsed": false,
+    "aiProvider": "Node 22 Cloud Hunter + Bilingual FR/EN Craft Classifier",
+    "logs": [
+      {
+        "id": "log-orch-start-1798306304425",
+        "timestamp": "2026-12-26T17:31:32.374Z",
+        "agentId": "orchestrator",
+        "agentName": "El-Maâlem Orchestrator",
+        "level": "info",
+        "message": "Dispatched parallel cloud crawl across 7 live Moroccan outlier boutiques (seed-live)."
+      },
+      {
+        "id": "log-feed-chabi-chic-1798306304425",
+        "timestamp": "2026-12-26T17:31:44.425Z",
+        "agentId": "boutique-hunter",
+        "agentName": "Outlier Boutique Hunter",
+        "level": "success",
+        "message": "Harvested 40 verified web-image models from Chabi Chic (shopify-json).",
+        "source": "Chabi Chic",
+        "itemsFound": 40
+      },
+      {
+        "id": "log-feed-err-moroccan-bazaar-1798306304425",
+        "timestamp": "2026-12-26T17:31:44.425Z",
+        "agentId": "boutique-hunter",
+        "agentName": "Outlier Boutique Hunter",
+        "level": "warn",
+        "message": "Moroccan Bazaar feed temporarily unavailable (This operation was aborted); preserved category balance with anchor radar.",
+        "source": "Moroccan Bazaar",
+        "itemsFound": 0
+      },
+      {
+        "id": "log-feed-lrnce-1798306304425",
+        "timestamp": "2026-12-26T17:31:44.425Z",
+        "agentId": "boutique-hunter",
+        "agentName": "Outlier Boutique Hunter",
+        "level": "success",
+        "message": "Harvested 30 verified web-image models from LRNCE (woocommerce-api).",
+        "source": "LRNCE",
+        "itemsFound": 30
+      },
+      {
+        "id": "log-feed-beni-rugs-1798306304425",
+        "timestamp": "2026-12-26T17:31:44.425Z",
+        "agentId": "boutique-hunter",
+        "agentName": "Outlier Boutique Hunter",
+        "level": "success",
+        "message": "Harvested 25 verified web-image models from Beni Rugs (shopify-json).",
+        "source": "Beni Rugs",
+        "itemsFound": 25
+      },
+      {
+        "id": "log-feed-baba-souk-1798306304425",
+        "timestamp": "2026-12-26T17:31:44.425Z",
+        "agentId": "boutique-hunter",
+        "agentName": "Outlier Boutique Hunter",
+        "level": "success",
+        "message": "Harvested 22 verified web-image models from Baba Souk (shopify-json).",
+        "source": "Baba Souk",
+        "itemsFound": 22
+      },
+      {
+        "id": "log-feed-tigmi-trading-1798306304425",
+        "timestamp": "2026-12-26T17:31:44.425Z",
+        "agentId": "boutique-hunter",
+        "agentName": "Outlier Boutique Hunter",
+        "level": "success",
+        "message": "Harvested 13 verified web-image models from Tigmi Trading (shopify-json).",
+        "source": "Tigmi Trading",
+        "itemsFound": 13
+      },
+      {
+        "id": "log-feed-casablanca-market-1798306304425",
+        "timestamp": "2026-12-26T17:31:44.425Z",
+        "agentId": "boutique-hunter",
+        "agentName": "Outlier Boutique Hunter",
+        "level": "success",
+        "message": "Harvested 30 verified web-image models from Casablanca Market (shopify-json).",
+        "source": "Casablanca Market",
+        "itemsFound": 30
+      },
+      {
+        "id": "log-analyst-done-1798306304428",
+        "timestamp": "2026-12-26T17:31:44.428Z",
+        "agentId": "craft-analyst",
+        "agentName": "Atelier Cost & Spec Analyst",
+        "level": "signal",
+        "message": "Enriched 58 balanced models across 8 craft categories with Maâlem atelier specs, MAD workshop costs, and outlier margin multipliers.",
+        "itemsFound": 58
+      }
+    ]
+  }
+}

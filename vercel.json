@@ -1,0 +1,16 @@
+{
+  "crons": [
+    {
+      "path": "/api/cron/hunt",
+      "schedule": "0 7 * * *"
+    }
+  ],
+  "functions": {
+    "src/app/api/hunt/route.ts": {
+      "maxDuration": 60
+    },
+    "src/app/api/cron/hunt/route.ts": {
+      "maxDuration": 60
+    }
+  }
+}

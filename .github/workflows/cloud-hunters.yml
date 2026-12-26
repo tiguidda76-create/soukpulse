@@ -1,0 +1,57 @@
+name: SoukPulse Cloud AI Hunters
+
+on:
+  schedule:
+    - cron: '0 */6 * * *'
+  workflow_dispatch:
+
+permissions:
+  contents: write
+
+concurrency:
+  group: soukpulse-cloud-hunters
+  cancel-in-progress: false
+
+jobs:
+  harvest-moroccan-craft-trends:
+    name: Harvest Live Moroccan Craft Models
+    runs-on: ubuntu-latest
+
+    steps:
+      - name: Checkout repository
+        uses: actions/checkout@v4
+        with:
+          ref: main
+          fetch-depth: 0
+
+      - name: Setup Node.js 22
+        uses: actions/setup-node@v4
+        with:
+          node-version: '22'
+
+      - name: Run Autonomous Moroccan Craft Hunters
+        run: node scripts/cloud-hunt.mjs
+
+      - name: Commit and push updated live snapshot
+        run: |
+          if git diff --quiet src/data/live-snapshot.json && [ -z "$(git ls-files --others --exclude-standard src/data/live-snapshot.json)" ]; then
+            echo "No changes in src/data/live-snapshot.json — skipping commit."
+            exit 0
+          fi
+          git config user.name "soukpulse-hunters[bot]"
+          git config user.email "soukpulse-hunters[bot]@users.noreply.github.com"
+          git add src/data/live-snapshot.json
+          git commit -m "chore(hunters): automated 6h Moroccan craft trend harvest"
+          git push origin HEAD:main
+
+      - name: Optionally ping Vercel Cron endpoint
+        if: ${{ secrets.VERCEL_CRON_URL != '' }}
+        env:
+          VERCEL_CRON_URL: ${{ secrets.VERCEL_CRON_URL }}
+          CRON_SECRET: ${{ secrets.CRON_SECRET }}
+        run: |
+          if [ -n "$CRON_SECRET" ]; then
+            curl -fsS --max-time 65 -H "Authorization: Bearer $CRON_SECRET" "$VERCEL_CRON_URL" || echo "Vercel cron ping returned non-200; snapshot commit already succeeded."
+          else
+            curl -fsS --max-time 65 "$VERCEL_CRON_URL" || echo "Vercel cron ping returned non-200; snapshot commit already succeeded."
+          fi

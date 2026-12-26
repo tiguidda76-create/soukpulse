@@ -1,26 +1,80 @@
 @import "tailwindcss";
 
-:root {
-  --background: #ffffff;
-  --foreground: #171717;
-}
-
 @theme inline {
-  --color-background: var(--background);
-  --color-foreground: var(--foreground);
-  --font-sans: var(--font-geist-sans);
-  --font-mono: var(--font-geist-mono);
+  --color-tadelakt: #F7F2E9;
+  --color-parchment: #EFE7D8;
+  --color-terracotta: #B84A27;
+  --color-brass: #C58638;
+  --color-zellige: #0E4D45;
+  --color-majorelle: #1B4B8A;
+  --color-ink: #191512;
+  --color-muted: #6C6054;
+  --color-sand-border: #E2D6C3;
+
+  --font-display: var(--font-display), Georgia, serif;
+  --font-sans: var(--font-sans), system-ui, sans-serif;
+  --font-mono: var(--font-mono), monospace;
 }
 
-@media (prefers-color-scheme: dark) {
-  :root {
-    --background: #0a0a0a;
-    --foreground: #ededed;
+@layer base {
+  html {
+    scroll-behavior: smooth;
+    font-family: var(--font-sans);
+  }
+
+  h1, h2, .font-editorial {
+    font-family: var(--font-display);
   }
 }
 
-body {
-  background: var(--background);
-  color: var(--foreground);
-  font-family: Arial, Helvetica, sans-serif;
+/* Subtle Moroccan zellige architectural lattice texture */
+.zellige-grid {
+  background-image:
+    radial-gradient(circle at 1px 1px, rgba(184, 74, 39, 0.08) 1px, transparent 0),
+    linear-gradient(to right, rgba(197, 134, 56, 0.06) 1px, transparent 1px),
+    linear-gradient(to bottom, rgba(197, 134, 56, 0.06) 1px, transparent 1px);
+  background-size: 36px 36px, 72px 72px, 72px 72px;
+}
+
+/* Subtle hammered brass hairline gradient */
+.brass-divider {
+  background: linear-gradient(
+    90deg,
+    transparent 0%,
+    rgba(197, 134, 56, 0.45) 20%,
+    rgba(184, 74, 39, 0.45) 50%,
+    rgba(14, 77, 69, 0.35) 80%,
+    transparent 100%
+  );
+}
+
+@keyframes pulse-soft {
+  0%, 100% {
+    opacity: 1;
+    transform: scale(1);
+  }
+  50% {
+    opacity: 0.45;
+    transform: scale(0.92);
+  }
+}
+
+.animate-pulse-soft {
+  animation: pulse-soft 2.2s ease-in-out infinite;
+}
+
+/* Clean custom scrollbars */
+::-webkit-scrollbar {
+  width: 7px;
+  height: 7px;
+}
+::-webkit-scrollbar-track {
+  background: #EFE7D8;
+}
+::-webkit-scrollbar-thumb {
+  background: #C9B99F;
+  border-radius: 999px;
+}
+::-webkit-scrollbar-thumb:hover {
+  background: #B84A27;
 }
