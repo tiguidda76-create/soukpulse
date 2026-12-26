@@ -9,7 +9,9 @@ import {
   buildOrchestratorTrendDigest,
   evaluateMoroccanAuthenticity,
 } from "@/lib/hunters/authenticity-gatekeeper";
+import { runApifySocialHunter } from "@/lib/hunters/apify-social-hunter";
 import { runBoutiqueHunter } from "@/lib/hunters/boutique-hunter";
+import { runFirecrawlHunter } from "@/lib/hunters/firecrawl-hunter";
 import { runSalonAndSocialHunter } from "@/lib/hunters/salon-social-hunter";
 import {
   getDataset,
@@ -254,14 +256,26 @@ export async function runHunterSwarm(
     }${options?.category && options.category !== "all" ? ` — Category: ${options.category}` : ""}.`,
   );
 
-  // Dispatch both specialist hunter pipelines in parallel
-  const [boutiqueRes, salonSocialRes] = await Promise.all([
+  // Dispatch all 4 specialist hunter pipelines in parallel:
+  // 1) 25 Pure Moroccan JSON feeds ($0)
+  // 2) Trade Salon & Social RSS/LLM Radar ($0 or Gemini/OpenAI)
+  // 3) Firecrawl Deep-Web & Protected Salon/Boutique Extractor (auto-activates with FIRECRAWL_API_KEY)
+  // 4) Apify Live TikTok & Instagram Hashtag Scraper (auto-activates with APIFY_TOKEN)
+  const [boutiqueRes, salonSocialRes, firecrawlRes, apifyRes] = await Promise.all([
     runBoutiqueHunter({
       focusQuery: options?.focusQuery,
       category: options?.category,
     }),
     runSalonAndSocialHunter({
       focusQuery: options?.focusQuery,
+    }),
+    runFirecrawlHunter({
+      focusQuery: options?.focusQuery,
+      category: options?.category,
+    }),
+    runApifySocialHunter({
+      focusQuery: options?.focusQuery,
+      category: options?.category,
     }),
   ]);
 
@@ -272,13 +286,20 @@ export async function runHunterSwarm(
   const salonAudit = filterModelsThroughGatekeeper(salonSocialRes.models, nowIso);
   const existingAudit = filterModelsThroughGatekeeper(existingDataset.models, nowIso);
 
-  const freshCombined = [...boutiqueRes.models, ...salonAudit.passed];
+  const freshCombined = [
+    ...firecrawlRes.models,
+    ...apifyRes.models,
+    ...boutiqueRes.models,
+    ...salonAudit.passed,
+  ];
   const { merged, newModelsFound } = mergeAndBalanceModels(
     freshCombined,
     existingAudit.passed,
   );
 
   const rejectedAudit = dedupeRejectedAudit([
+    ...firecrawlRes.rejectedAudit,
+    ...apifyRes.rejectedAudit,
     ...boutiqueRes.rejectedAudit,
     ...salonAudit.rejected,
     ...existingAudit.rejected,
@@ -311,14 +332,23 @@ export async function runHunterSwarm(
     merged.length,
   );
 
-  const sourcesScanned = boutiqueRes.totalSources + 4; // pure Moroccan collection feeds + 4 live RSS salon/social channels
-  const sourcesSucceeded = boutiqueRes.succeededSources + 4;
+  const sourcesScanned =
+    boutiqueRes.totalSources + 4 + firecrawlRes.totalSources + apifyRes.totalSources;
+  const sourcesSucceeded =
+    boutiqueRes.succeededSources + 4 + firecrawlRes.succeededSources + apifyRes.succeededSources;
+
+  const activeEngines: string[] = [salonSocialRes.aiProvider];
+  if (firecrawlRes.enabled) activeEngines.push("Firecrawl Deep-Web");
+  if (apifyRes.enabled) activeEngines.push("Apify TikTok/IG");
+  const combinedProviderLabel = activeEngines.join(" + ");
 
   const doneLog = makeLog(
     "orchestrator",
     "El-Maâlem Orchestrator",
     "success",
-    `Mission complete in ${(durationMs / 1000).toFixed(1)}s — ${boutiqueRes.succeededSources}/${boutiqueRes.totalSources} Moroccan atelier collections crawled, ${merged.length} 100% authentic pieces + Executive Brief ready.`,
+    `Mission complete in ${(durationMs / 1000).toFixed(1)}s — ${sourcesSucceeded}/${sourcesScanned} sources succeeded (${boutiqueRes.succeededSources}/${boutiqueRes.totalSources} pure Moroccan collections${
+      firecrawlRes.enabled ? `, Firecrawl +${firecrawlRes.models.length}` : ""
+    }${apifyRes.enabled ? `, Apify +${apifyRes.models.length}` : ""}), ${merged.length} 100% authentic pieces ready.`,
     "SoukPulse Cloud",
     merged.length,
   );
@@ -326,6 +356,8 @@ export async function runHunterSwarm(
   const logs: AgentLogEntry[] = [
     startLog,
     ...boutiqueRes.logs,
+    ...firecrawlRes.logs,
+    ...apifyRes.logs,
     ...salonSocialRes.logs,
     gatekeeperSummaryLog,
     analystLog,
@@ -343,8 +375,8 @@ export async function runHunterSwarm(
     totalModels: merged.length,
     newModelsFound,
     rejectedCount: rejectedAudit.length,
-    aiSynthesisUsed: salonSocialRes.aiUsed,
-    aiProvider: salonSocialRes.aiProvider,
+    aiSynthesisUsed: salonSocialRes.aiUsed || firecrawlRes.enabled || apifyRes.enabled,
+    aiProvider: combinedProviderLabel,
     logs,
   };
 

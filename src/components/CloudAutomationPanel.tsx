@@ -135,28 +135,36 @@ export function CloudAutomationPanel({
 
   const optionalKeys = [
     {
+      envVar: "FIRECRAWL_API_KEY",
+      label: "Firecrawl Deep-Web & Salon Extractor",
+      configured: Boolean(health?.firecrawlConfigured),
+      benefit:
+        "Unlocks JS-rendered NY NOW, Who's Next, Maison&Objet, Faire, Ankorstore & protected Moroccan boutiques (25 Shopify/Woo feeds stay 100% free — zero wasted credits).",
+    },
+    {
+      envVar: "APIFY_TOKEN",
+      label: "Apify Live TikTok & Instagram Scraper",
+      configured: Boolean(health?.apifyConfigured),
+      benefit:
+        "Pulls live TikTok & Instagram hashtag video/post thumbnails, creator handles, and view/like counts for #raffialamp, #moroccanbrass & #moroccanbabouche.",
+    },
+    {
       envVar: "GEMINI_API_KEY",
-      label: "Google Gemini Synthesis",
+      label: "Google Gemini AI Trend Synthesis",
       configured: Boolean(health?.geminiConfigured),
-      benefit: "Synthesizes fresh Maâlem workshop briefings & breakout salon/social insights",
+      benefit: "Synthesizes fresh Maâlem workshop briefings & breakout salon/social insights.",
     },
     {
       envVar: "OPENAI_API_KEY",
       label: "OpenAI Synthesis Fallback",
       configured: Boolean(health?.openaiConfigured),
-      benefit: "Alternative LLM reasoning engine for trend scoring & craft spec enrichment",
+      benefit: "Alternative LLM reasoning engine for trend scoring & craft spec enrichment.",
     },
     {
       envVar: "CRON_SECRET",
       label: "Vercel Cron Bearer Guard",
       configured: Boolean(health?.cronSecretConfigured),
-      benefit: "Protects /api/cron/hunt so only authorized Vercel Cron jobs trigger sweeps",
-    },
-    {
-      envVar: "APIFY_TOKEN",
-      label: "Apify Deep Social Scraper",
-      configured: Boolean(health?.apifyConfigured),
-      benefit: "Unlocks deeper TikTok & Instagram hashtag video/post velocity extraction",
+      benefit: "Protects /api/cron/hunt so only authorized Vercel Cron jobs trigger scheduled sweeps.",
     },
   ];
 
@@ -293,16 +301,16 @@ export function CloudAutomationPanel({
                 <Bot className="h-4 w-4 text-[#B84A27]" />
               </div>
               <h4 className="mt-2 text-sm font-semibold text-[#191512]">
-                El-Maâlem Orchestrator &amp; 4 Live Hunters
+                El-Maâlem Orchestrator &amp; 5 Specialist Agents
               </h4>
               <p className="mt-1 text-xs leading-relaxed text-[#5A4F45]">
-                Crawls outlier Shopify/WooCommerce APIs, salon &amp; social feeds, and computes MAD workshop costs.
+                Crawls 25 pure Moroccan feeds ($0) + optional Firecrawl &amp; Apify engines, gates authenticity, and computes MAD margins.
               </p>
             </div>
             <div className="mt-3 border-t border-[#E2D6C3] pt-2.5 font-mono text-[10px] text-[#4A4037]">
               {latestRun
                 ? `Last: ${latestRun.sourcesSucceeded}/${latestRun.sourcesScanned} feeds in ${(latestRun.durationMs / 1000).toFixed(1)}s`
-                : "7 Live Feeds + Salon/Social Radar"}
+                : "25 Pure Moroccan Feeds + Gatekeeper"}
             </div>
           </div>
 
@@ -495,17 +503,6 @@ export function CloudAutomationPanel({
           ))}
         </div>
 
-        {typeof health?.firecrawlConfigured === "boolean" && (
-          <div className="mt-3 flex items-center justify-between rounded-xl border border-[#E2D6C3] bg-[#F7F2E9] px-4 py-2.5 text-xs">
-            <div className="flex items-center gap-2">
-              <code className="font-mono font-semibold text-[#191512]">FIRECRAWL_API_KEY</code>
-              <span className="text-[#6C6054]">Optional JavaScript-rendered boutique page extractor</span>
-            </div>
-            <span className="font-mono text-[11px] font-semibold text-[#6C6054]">
-              {health.firecrawlConfigured ? "Connected" : "Optional • Not Set"}
-            </span>
-          </div>
-        )}
       </section>
     </div>
   );
