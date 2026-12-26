@@ -168,34 +168,34 @@ function buildSearchQueries(focusQuery?: string, category?: CraftCategoryId | "a
     return [
       {
         label: `Custom Firecrawl Mission: ${focusQuery.trim()}`,
-        query: `handmade Moroccan ${focusQuery.trim()} craft artisanat (product OR collection OR "NY NOW" OR "Who's Next" OR Faire OR Ankorstore)`,
+        query: `handmade Moroccan ${focusQuery.trim()} artisan craft shop`,
       },
     ];
   }
 
   if (category && category !== "all") {
     const categoryQueryMap: Record<CraftCategoryId, string> = {
-      "cuivre-lamps": `handmade Moroccan brass pendant OR hammered copper wall sconce OR cuivre lamp (atelier OR Faire OR Ankorstore OR "Maison&Objet")`,
-      "raffia-lamps": `handmade Moroccan raffia pendant OR fringed doum palm lamp OR "suspension raphia" (atelier OR Faire OR Ankorstore)`,
-      rugs: `handmade Moroccan Beni Ourain OR Azilal OR Boujad wool rug ("NY NOW" OR "Maison&Objet" OR Marrakech atelier)`,
-      tabourets: `handmade Moroccan beldi tabouret wood palm stool OR leather pouf ("Maison&Objet" OR Faire OR Ankorstore)`,
-      "leather-bags-belts": `handmade Moroccan Fes leather belt OR braided leather bag OR maroquinerie ("Who's Next" OR Faire OR Ankorstore)`,
-      babouches: `handmade Moroccan leather babouche slippers Marrakech Fes ("Who's Next" OR Kessy Beldi OR Faire)`,
-      ceramics: `handmade Moroccan Tamegroute green pottery OR Fez Safi ceramic vase ("Maison&Objet" OR "NY NOW" OR Faire)`,
-      "home-decor": `handmade Moroccan Beldi blown glass OR hammered brass mirror OR doum basket (Faire OR Ankorstore OR "NY NOW")`,
+      "cuivre-lamps": `handmade Moroccan brass pendant lamp cuivre wall sconce`,
+      "raffia-lamps": `handmade Moroccan raffia pendant light fringed palm shade`,
+      rugs: `handmade Moroccan Beni Ourain Azilal wool rug Marrakech`,
+      tabourets: `handmade Moroccan beldi wood palm tabouret stool`,
+      "leather-bags-belts": `handmade Moroccan Fes braided leather belt bag`,
+      babouches: `handmade Moroccan leather babouche slippers Marrakech`,
+      ceramics: `handmade Moroccan Tamegroute green pottery Fez ceramic`,
+      "home-decor": `handmade Moroccan Beldi blown glass brass mirror basket`,
     };
     return [{ label: `Firecrawl Category Radar (${category})`, query: categoryQueryMap[category] }];
   }
 
-  // Credit-smart default: 2 high-leverage queries covering salons + protected Moroccan outliers
+  // Credit-smart default: 2 clean high-recall queries discovering outliers beyond our 25 direct feeds
   return [
     {
-      label: "Salons & Lighting Outliers (NY NOW / Maison&Objet / Ankorstore)",
-      query: `handmade Moroccan raffia lamp OR pierced brass pendant OR cuivre sconce ("NY NOW" OR "Maison&Objet" OR Ankorstore OR Faire OR "Arte Marruecos")`,
+      label: "Lighting & Craft Outliers (Raffia & Pierced Brass)",
+      query: `handmade Moroccan raffia pendant light brass wall sconce Marrakech`,
     },
     {
-      label: "Paris Fashion & Beldi Outliers (Who's Next / Kessy Beldi)",
-      query: `handmade Moroccan leather babouche OR braided leather belt OR beldi tabouret ("Who's Next" OR "Kessy Beldi" OR Ankorstore OR Faire)`,
+      label: "Leather, Babouche & Beldi Outliers (Fes / Marrakech / Paris)",
+      query: `handmade Moroccan leather babouche braided belt beldi tabouret`,
     },
   ];
 }
