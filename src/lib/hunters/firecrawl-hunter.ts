@@ -33,11 +33,16 @@ interface FirecrawlSearchItem {
 
 interface FirecrawlSearchResponse {
   success?: boolean;
-  data?: FirecrawlSearchItem[];
+  data?:
+    | FirecrawlSearchItem[]
+    | {
+        web?: FirecrawlSearchItem[];
+        news?: FirecrawlSearchItem[];
+      };
   error?: string;
 }
 
-const FIRECRAWL_TIMEOUT_MS = 12_000;
+const FIRECRAWL_TIMEOUT_MS = 18_000;
 
 function makeLog(
   level: AgentLogEntry["level"],
@@ -234,7 +239,7 @@ export async function runFirecrawlHunter(options?: {
   await Promise.all(
     queries.map(async (target) => {
       try {
-        const res = await fetch("https://api.firecrawl.dev/v1/search", {
+        const res = await fetch("https://api.firecrawl.dev/v2/search", {
           method: "POST",
           signal: AbortSignal.timeout(FIRECRAWL_TIMEOUT_MS),
           headers: {
@@ -252,18 +257,21 @@ export async function runFirecrawlHunter(options?: {
         });
 
         if (!res.ok) {
-          logs.push(makeLog("warn", `Firecrawl query "${target.label}" returned HTTP ${res.status}.`, target.label));
+          logs.push(makeLog("warn", `Firecrawl v2 query "${target.label}" returned HTTP ${res.status}.`, target.label));
           return;
         }
 
         const payload = (await res.json()) as FirecrawlSearchResponse;
-        const items = Array.isArray(payload.data) ? payload.data : [];
+        const items = Array.isArray(payload.data)
+          ? payload.data
+          : [...(payload.data?.web ?? []), ...(payload.data?.news ?? [])];
         succeededSources += 1;
 
         let verifiedInQuery = 0;
 
         for (const item of items) {
-          const url = item.url || item.metadata?.sourceURL;
+          const rawUrl = item.url || item.metadata?.sourceURL;
+          const url = rawUrl ? rawUrl.replace(/[?&]srsltid=[^&]+/i, "") : undefined;
           const title = (item.title || item.metadata?.title || "").replace(/\s*[|–—-]\s*[^|–—-]+$/, "").trim();
           if (!url || !title || title.length < 4) continue;
 
